@@ -588,6 +588,18 @@
     "score": 5
   },
   {
+    "id": "s_w3drpq",
+    "headline": "Mysterious new viruses reveal a missing link in evolution",
+    "summary": "Scientists have discovered previously unknown viruses that could help explain how some of life’s earliest biological structures evolved. The surprising findings challenge a longstanding evolutionary theory and suggest…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm",
+    "published_at": "2026-11-23T10:45:53.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
     "id": "s_w1yxl8",
     "headline": "A black hole the size of an atom could destroy an entire star",
     "summary": "MIT scientists have discovered that tiny black holes left over from the Big Bang could slowly devour stars from within, eventually triggering spectacular explosions visible across galaxies. Detecting these unusual…",
@@ -5060,22 +5072,6 @@
     "source": "Mongabay",
     "url": "https://news.mongabay.com/2026/08/tapirs-bats-and-nests-how-plastic-infiltrates-amazonian-wildlife/",
     "published_at": "2026-08-18T21:12:13.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_fpsz4a",
-    "headline": "On the Great Barrier Reef, management by Traditional Owners is growing",
-    "summary": "PERTH, Australia — “There’s this beautiful underwater garden out there,” says Mercy Singleton, referring to the vast network of colorful corals that make up the Great Barrier Reef off eastern Australia’s Queensland…",
-    "category": "science",
-    "country": {
-      "code": "AU",
-      "name": "Australia",
-      "flag": "🇦🇺"
-    },
-    "source": "Mongabay",
-    "url": "https://news.mongabay.com/2026/08/on-the-great-barrier-reef-management-by-traditional-owners-is-growing/",
-    "published_at": "2026-08-18T18:35:11.000Z",
     "read_minutes": 2,
     "score": 2
   }
