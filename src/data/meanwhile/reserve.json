@@ -588,18 +588,6 @@
     "score": 5
   },
   {
-    "id": "s_1owxrg0",
-    "headline": "Earth's core may be leaking a 4.5-billion-year-old secret",
-    "summary": "Scientists have discovered an unusual carbon signature in Hawaiian volcanic rocks that suggests some of Earth's carbon originated in ancient meteorites and later escaped from deep within the planet's core. The discovery…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
-    "published_at": "2026-11-23T05:53:36.000Z",
-    "read_minutes": 2,
-    "score": 4
-  },
-  {
     "id": "s_ws3ewh",
     "headline": "Astronomers may have discovered a black hole born before the first stars",
     "summary": "A mysterious object named Phoebe, detected when it briefly magnified a distant star, could be a primordial black hole formed just after the Big Bang. With an estimated mass only three times that of the Moon, it may be a…",
@@ -608,6 +596,18 @@
     "source": "ScienceDaily",
     "url": "https://www.sciencedaily.com/releases/2026/11/261122060346.htm",
     "published_at": "2026-11-26T02:00:33.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_1owxrg0",
+    "headline": "Earth's core may be leaking a 4.5-billion-year-old secret",
+    "summary": "Scientists have discovered an unusual carbon signature in Hawaiian volcanic rocks that suggests some of Earth's carbon originated in ancient meteorites and later escaped from deep within the planet's core. The discovery…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
+    "published_at": "2026-11-23T05:53:36.000Z",
     "read_minutes": 2,
     "score": 4
   },
@@ -2868,6 +2868,34 @@
     "score": 3
   },
   {
+    "id": "s_17uai3g",
+    "headline": "The First-Ever Children's Booker Prize Revealed Its Eight Shortlisted Finalists. Meet the Four Young Judges Deciding the Winner",
+    "summary": "Launched amid a historic low in youth reading enjoyment, the award will be decided by a joint panel of three adults and four young readers, who were selected from more than 4,000 applicants",
+    "category": "culture",
+    "country": null,
+    "source": "Smithsonian",
+    "url": "https://www.smithsonianmag.com/smart-news/the-first-ever-childrens-booker-prize-revealed-its-eight-shortlisted-finalists-meet-the-four-young-judges-deciding-the-winner-180989940/",
+    "published_at": "2026-11-24T20:44:37.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_13ya2c8",
+    "headline": "Peggy Guggenheim's First Art Gallery Lasted Just 18 Months. But Its 21 Exhibitions Showed a Multitude of Modern Art Masterpieces",
+    "summary": "A new exhibition at the Royal Academy of the Arts in London revisits Guggenheim Jeune, the short-lived art gallery where the American socialite introduced a skeptical British public to surrealism and abstraction",
+    "category": "culture",
+    "country": {
+      "code": "US",
+      "name": "United States",
+      "flag": "🇺🇸"
+    },
+    "source": "Smithsonian",
+    "url": "https://www.smithsonianmag.com/smart-news/peggy-guggenheims-first-art-gallery-lasted-just-18-months-but-its-21-exhibitions-showed-a-multitude-of-modern-art-masterpieces-180989930/",
+    "published_at": "2026-11-23T21:39:51.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
     "id": "s_5frxow",
     "headline": "Look Up This Week to See November's Full Beaver Moon—the First of Four Back-to-Back Supermoons Over the Coming Months",
     "summary": "The next one will occur on Christmas Eve, which, according to a stricter supermoon definition, is a rare coincidence that hasn't happened since 1787",
@@ -5036,38 +5064,6 @@
     "source": "Mongabay",
     "url": "https://news.mongabay.com/2026/08/why-every-endangered-species-needs-a-champion-a-conversation-with-conservationist-bill-konstant/",
     "published_at": "2026-08-20T00:09:29.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_atqovf",
-    "headline": "Egypt’s deserts show why ecological knowledge matters in conservation (commentary)",
-    "summary": "Egypt’s deserts are often introduced to the world as empty: Wide horizons, silence, heat, sand and stone. In tourism brochures they become dramatic scenery. In archaeological writing they can appear as corridors around…",
-    "category": "planet",
-    "country": {
-      "code": "EG",
-      "name": "Egypt",
-      "flag": "🇪🇬"
-    },
-    "source": "Mongabay",
-    "url": "https://news.mongabay.com/2026/08/egypts-deserts-show-why-ecological-knowledge-matters-in-conservation-commentary/",
-    "published_at": "2026-08-19T15:13:56.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1j8iyvq",
-    "headline": "Cougars cut deadly vehicle-deer collisions in the US by up to 76%, study shows",
-    "summary": "If you’re a black-tailed deer on the Olympic Peninsula in the U.S. state of Washington, you’re always surrounded by friends and family. You are free-range, with abundant food to forage in familiar woods and meadows. But…",
-    "category": "animals",
-    "country": {
-      "code": "US",
-      "name": "United States",
-      "flag": "🇺🇸"
-    },
-    "source": "Mongabay",
-    "url": "https://news.mongabay.com/2026/08/cougars-cut-deadly-vehicle-deer-collisions-in-the-u-s-by-up-to-76-study-shows/",
-    "published_at": "2026-08-19T13:06:54.000Z",
     "read_minutes": 2,
     "score": 2
   }
