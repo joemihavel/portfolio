@@ -588,6 +588,18 @@
     "score": 5
   },
   {
+    "id": "s_v3u27u",
+    "headline": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
+    "summary": "More than a mile beneath the surface of the Red Sea, scientists have discovered rare underwater lakes that could reveal secrets about Earth's ancient oceans and the possibility of alien life. Known as brine pools, these…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261125045259.htm",
+    "published_at": "2026-11-26T02:42:37.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
     "id": "s_ws3ewh",
     "headline": "Astronomers may have discovered a black hole born before the first stars",
     "summary": "A mysterious object named Phoebe, detected when it briefly magnified a distant star, could be a primordial black hole formed just after the Big Bang. With an estimated mass only three times that of the Moon, it may be a…",
@@ -2856,6 +2868,18 @@
     "score": 4
   },
   {
+    "id": "s_vwzjce",
+    "headline": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+    "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+    "published_at": "2026-12-02T03:25:23.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
     "id": "s_bv6grj",
     "headline": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
     "summary": "Positrons are the antimatter counterpart of an electron. Physicists trapped a positron and cooled it to temperatures near absolute zero. Positron is suspended in a wall-free trap, safely separated from ordinary matter…",
@@ -5036,34 +5060,6 @@
     "source": "Good News Network",
     "url": "https://www.goodnewsnetwork.org/fishing-guide-helps-save-entangled-manatee-while-calf-watches/",
     "published_at": "2026-08-12T11:00:31.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1ju7hwr",
-    "headline": "Nepal pushes for hydropower in protected areas through legal grey area",
-    "summary": "KATHMANDU – Nepal’s government has allowed several private hydropower producers to develop projects inside protected areas and the buffer zones surrounding them, contravening a Supreme Court order, a Mongabay…",
-    "category": "planet",
-    "country": {
-      "code": "NP",
-      "name": "Nepal",
-      "flag": "🇳🇵"
-    },
-    "source": "Mongabay",
-    "url": "https://news.mongabay.com/2026/08/nepal-pushes-for-hydropower-in-protected-areas-through-legal-grey-area/",
-    "published_at": "2026-08-20T05:16:08.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_od99g3",
-    "headline": "Why every endangered species needs a champion: a conversation with conservationist Bill Konstant",
-    "summary": "Russell Mittermeier has a running joke about Bill Konstant. The two have worked together, off and on, for more than four decades, and Mittermeier writes in the foreword to Wrestles With Wolves that Konstant seems to…",
-    "category": "animals",
-    "country": null,
-    "source": "Mongabay",
-    "url": "https://news.mongabay.com/2026/08/why-every-endangered-species-needs-a-champion-a-conversation-with-conservationist-bill-konstant/",
-    "published_at": "2026-08-20T00:09:29.000Z",
     "read_minutes": 2,
     "score": 2
   }

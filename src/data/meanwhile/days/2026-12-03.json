@@ -1,0 +1,991 @@
+{
+  "day": "2026-12-03",
+  "generated_at": "2026-12-03T05:28:19.951Z",
+  "count": 52,
+  "fresh_count": 52,
+  "stories": [
+    {
+      "id": "s_wbhenb",
+      "headline": "Lake Chad More Than Doubles in Size Over 25 Years, Upending Reputation as Symbol of the Climate Crisis",
+      "summary": "Since the new millennium, the water volume in a vital North African lake has more than doubled, opening up irrigation potential for over 60 million acres of farmable land, home some 30 million people. For decades…",
+      "category": "planet",
+      "country": null,
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/lake-chad-more-than-doubles-in-size-over-25-years-upending-reputation-as-symbol-of-the-climate-crisis/",
+      "published_at": "2026-12-02T14:00:22.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lake-Chad-in-2018-NASA-public-domain.jpg",
+        "alt": null,
+        "w": 1296,
+        "h": 750
+      }
+    },
+    {
+      "id": "s_ynb52y",
+      "headline": "Giving Tuesday: Employees Turn Volunteer Hours into Grants from Target for Local Charities",
+      "summary": "This Giving Tuesday, Target is recognizing 100 employees for their volunteer service and letting them direct a combined $1 million in grants to nonprofits of their choosing. This Year’s Grants Eleven of those team…",
+      "category": "people",
+      "country": null,
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
+      "published_at": "2026-12-01T16:31:07.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Target-employee-Kerry-Stroh-presenting-her-check-courtesy-of-Target.png",
+        "alt": null,
+        "w": 701,
+        "h": 394
+      }
+    },
+    {
+      "id": "s_no6505",
+      "headline": "Town Rewards a Woman Whose Thanksgiving Meal Feeds Thousands with a New Car",
+      "summary": "After 37 years of eating Gloria Kennard’s Thanksgiving dinners, a Texas community was hungry to return the kindness. The devout woman cooks for 2,000 people every year, but as she prepared for this year’s Turkey Day…",
+      "category": "communities",
+      "country": {
+        "code": "TR",
+        "name": "Türkiye",
+        "flag": "🇹🇷"
+      },
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/town-rewards-a-woman-whose-thanksgiving-meal-feeds-thousands-with-a-new-car/",
+      "published_at": "2026-11-26T16:30:18.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/maxresdefault-7.jpg",
+        "alt": null,
+        "w": 1280,
+        "h": 720
+      }
+    },
+    {
+      "id": "s_ianm5c",
+      "headline": "Making Peace With a Himalayan ‘Ghost’",
+      "summary": "Last winter, Deachen Chuskit took her cows to graze in the upper Himalayan desert of Ladakh. The snow had covered the pasturelands nearby, forcing her and other villagers to take their livestock farther from their…",
+      "category": "animals",
+      "country": null,
+      "source": "Reasons to be Cheerful",
+      "url": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
+      "published_at": "2026-11-27T08:00:59.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/shutterstock_1294659418-scaled.jpg",
+        "alt": null,
+        "w": 1800,
+        "h": 1200
+      }
+    },
+    {
+      "id": "s_hydw9q",
+      "headline": "A $40 HIV prevention shot is now arriving in countries across Africa",
+      "summary": "TEAM A twice-yearly HIV prevention shot that costs about $28,000 a year in the U.S. is now arriving in Africa for roughly $40. The first global shipment of generic lenacapavir landed in Zambia on Wednesday, the Global…",
+      "category": "tiny",
+      "country": {
+        "code": "UG",
+        "name": "Uganda",
+        "flag": "🇺🇬"
+      },
+      "source": "The Optimist Daily",
+      "url": "https://www.optimistdaily.com/2026/12/a-40-hiv-prevention-shot-is-now-arriving-in-countries-across-africa/",
+      "published_at": "2026-12-02T00:00:05.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.optimistdaily.com/wp-content/uploads/vaccine-bottles-Depositphotos_2162303_S.jpg",
+        "alt": null,
+        "w": 1000,
+        "h": 665
+      }
+    },
+    {
+      "id": "s_kxaob6",
+      "headline": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+      "summary": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery…",
+      "category": "science",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+      "published_at": "2026-11-28T01:30:16.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/ultra-faint-galaxy-lap1-b.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_7mm2hj",
+      "headline": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+      "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest…",
+      "category": "achievement",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+      "published_at": "2026-11-29T04:15:58.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/early-earth-plate-tectonics.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_1qziiud",
+      "headline": "Shuttered for Nearly 20 Years, the Old Acropolis Museum in Athens Just Reopened With Antiquities and Contemporary Art in Time-Transcending Conversation",
+      "summary": "The first museum built in modern Greece is open to the public once again in its humble stone structure by the Parthenon. Greece's culture minister calls it \"a space for dialogue between the past and the present\"",
+      "category": "culture",
+      "country": {
+        "code": "GR",
+        "name": "Greece",
+        "flag": "🇬🇷"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/shuttered-for-nearly-20-years-the-old-acropolis-museum-in-athens-just-reopened-with-antiquities-and-contemporary-art-in-time-transcending-conversation-180989952/",
+      "published_at": "2026-11-30T19:07:41.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/bFTvzAj2moPX84Y4V-HC_4d6vmA=/fit-in/1600x0/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ca/93/ca936f43-1ec1-4600-9a55-1348c38640bf/gettyimages-2306017659.jpg",
+        "alt": "The Old Acropolis Museum in Athens reopened to the public last week after being closed for nearly 20 years.",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_1gkue45",
+      "headline": "New grant backs local management of six key Southern African conservation areas",
+      "summary": "The Peace Parks Foundation, a nonprofit working to protect conservation landscapes across Southern Africa, has secured a $29.2 million grant to strengthen local management of six critical protected areas in the region…",
+      "category": "planet",
+      "country": null,
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-grant-backs-local-management-of-six-key-southern-african-conservation-areas/",
+      "published_at": "2026-12-01T10:21:57.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01101756/04_Field-operations-in-Zinave-National-Park-Landscape_GLTFCA-%C2%A9Peace-Parks-Foundation-1-scaled.jpg",
+        "alt": null,
+        "w": 2560,
+        "h": 1707
+      }
+    },
+    {
+      "id": "s_1dvx4z7",
+      "headline": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+      "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the…",
+      "category": "people",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "published_at": "2026-11-29T13:37:04.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/paleolithic-flint-tools.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_1oluc14",
+      "headline": "America's Thanksgiving Parade in Detroit Is Celebrating 100 Years of Elaborate Floats, Papier-Mâché 'Big Heads' and a Distinguished Clown Corps",
+      "summary": "A new exhibition at the Detroit Historical Society looks back at 100 years of the city's Thanksgiving Day parade, which is tied with New York City for the country's second-oldest",
+      "category": "communities",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "flag": "🇺🇸"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/america-thanksgiving-parade-in-detroit-is-celebrating-100-years-of-elaborate-floats-papier-Mache-big-heads-and-a-distinguished-clown-corps-180989943/",
+      "published_at": "2026-11-25T18:50:16.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/Q4ku1R9YKlw_tUgphylARZIut_c=/fit-in/1600x0/filters:focal(640x512:641x513)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cf/b5/cfb5adb7-44fa-4763-badd-10ffadf2ff21/1280px-2022_americas_thanksgiving_parade_-_big_head_corps_-_6c5a2766.jpg",
+        "alt": "The Big Head Corps in the 2022 America&amp;#39;s Thanksgiving Parade in downtown Detroit",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_11zajew",
+      "headline": "Solar above, fish below: Double-decker farms could rival US power use",
+      "summary": "Floating solar panels over the world’s fish and shrimp ponds could generate 4,100 terawatt-hours of electricity, avoiding up to 2.5 billion tons of emissions.",
+      "category": "animals",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "flag": "🇺🇸"
+      },
+      "source": "Anthropocene",
+      "url": "https://www.anthropocenemagazine.org/2026/11/solar-above-fish-below-double-decker-farms-could-rival-us-power-use/?utm_source=rss&utm_medium=rss&utm_campaign=solar-above-fish-below-double-decker-farms-could-rival-us-power-use",
+      "published_at": "2026-11-06T13:00:43.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.anthropocenemagazine.org/wp-content/uploads/2026/11/aquavoltaics.jpg",
+        "alt": "Solar above, fish below: Double-decker farms could rival US power use",
+        "w": 795,
+        "h": 525
+      }
+    },
+    {
+      "id": "s_4zu5xo",
+      "headline": "Sunscreen, sweat and permastank: the science of stubborn laundry stains",
+      "summary": "Most stubborn laundry stains are a chemistry problem, and the fix depends on matching the treatment to the molecule. Fats need fat-digesting enzymes, plant pigments break down under ultraviolet light, and mineral…",
+      "category": "tiny",
+      "country": null,
+      "source": "The Optimist Daily",
+      "url": "https://www.optimistdaily.com/2026/11/sunscreen-sweat-and-permastank-the-science-of-stubborn-laundry-stains/",
+      "published_at": "2026-11-25T00:00:16.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.optimistdaily.com/wp-content/uploads/hand-asian-housewife-washing-white-Depositphotos_789309788_S.jpg",
+        "alt": null,
+        "w": 1000,
+        "h": 667
+      }
+    },
+    {
+      "id": "s_1q3av70",
+      "headline": "Earth's next ice age may have already begun. Global warming stopped it",
+      "summary": "Scientists have uncovered surprising evidence that Earth’s next ice age may have already begun, only to be stopped by global warming. By studying ancient plants preserved beneath the Barnes Ice Cap in the Canadian…",
+      "category": "science",
+      "country": {
+        "code": "CA",
+        "name": "Canada",
+        "flag": "🇨🇦"
+      },
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
+      "published_at": "2026-11-24T09:29:15.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/new-ice-age-frozen-planet-earth.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_11r4eak",
+      "headline": "Indigenous Hunters Drove Bison Off This Tall Cliff for 3,000 Years. It's Only the Second Buffalo Jump Ever Discovered in Texas",
+      "summary": "Two science teachers were hiking when they stumbled on hundreds of ancient buffalo bones in Caprock Canyons State Park, which is today home to the Texas State Bison Herd",
+      "category": "culture",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "flag": "🇺🇸"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/indigenous-hunters-drove-bison-off-a-cliff-for-3000-years-its-only-the-second-buffalo-jump-ever-discovered-in-texas-180989941/",
+      "published_at": "2026-11-25T13:10:00.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/4mVvgFuym3cBM8XqiMf0CmhnS9w=/fit-in/1600x0/filters:focal(586x402:587x403)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/1f/f3/1ff35c0f-5799-4e52-bedc-995388f8df6e/8878605403_1c7691832a_o.jpg",
+        "alt": "Today,&amp;nbsp;Caprock Canyons State Park&amp;nbsp;is home to the Texas State Bison Herd, which officials say is made up of the descendants of the tens of millions of Southern Plains bison that used to roam the land.",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_1ar787g",
+      "headline": "On India’s islands in the stream, farmers and elephants try to get along",
+      "summary": "In the Indian state of West Bengal, the shifting sandbars of the Teesta River attract both migrant farmers and wild elephants, bringing them into close proximity — and sometimes conflict. The sandbars are raised…",
+      "category": "planet",
+      "country": {
+        "code": "IN",
+        "name": "India",
+        "flag": "🇮🇳"
+      },
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/on-indias-islands-in-the-stream-farmers-and-elephants-try-to-get-along/",
+      "published_at": "2026-12-02T09:13:38.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02091308/The_Gigantic-1200x800-1.jpg",
+        "alt": null,
+        "w": 1200,
+        "h": 800
+      }
+    },
+    {
+      "id": "s_eohofo",
+      "headline": "‘Autos for Love’ Owners Delight in Giving Away Cars to Needy Neighbors",
+      "summary": "Once a year, the owners of a Texas auto-repair shop would refurbish a donated car and then hand the keys to a member of their community in need. But thanks to their generosity and the generosity of others, they’ve been…",
+      "category": "people",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "flag": "🇺🇸"
+      },
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
+      "published_at": "2026-11-25T14:00:36.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Cathy-and-Dane-Bailey-from-Auto-Experts-of-Colleyville-credit-Autos-for-Love.jpg",
+        "alt": null,
+        "w": 1306,
+        "h": 750
+      }
+    },
+    {
+      "id": "s_1beyviv",
+      "headline": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
+      "summary": "Texas residents are farming land that isn’t theirs for free in order to raise money to help send kids—who also aren’t theirs—off to college. As true to the spirit of Thanksgiving as anything you’ll read this week, the…",
+      "category": "communities",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "flag": "🇺🇸"
+      },
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
+      "published_at": "2026-11-26T12:30:16.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Gruver-High-School.jpg",
+        "alt": null,
+        "w": 1353,
+        "h": 750
+      }
+    },
+    {
+      "id": "s_17ldrzn",
+      "headline": "In coastal Cameroon, women depend on smoked fish, mangroves and conservation",
+      "summary": "LONDJI, Cameroon — At 43, Bibiche makes a living smoking fish on Cameroon’s coast. The work means long nights beside a fire, rising costs and days when there is barely enough fish to process. She also knows that the…",
+      "category": "animals",
+      "country": {
+        "code": "CM",
+        "name": "Cameroon",
+        "flag": "🇨🇲"
+      },
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/in-coastal-cameroon-women-depend-on-smoked-fish-mangroves-and-conservation/",
+      "published_at": "2026-12-01T17:42:45.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01114640/smoked-fish-cameroon.jpg",
+        "alt": null,
+        "w": 2025,
+        "h": 1350
+      }
+    },
+    {
+      "id": "s_cdjce1",
+      "headline": "A space telescope hunting for dark matter just discovered something unexpected",
+      "summary": "ESA’s Euclid space telescope has discovered its first previously unknown comet, despite being designed to study distant galaxies and the mysteries of the dark Universe. The icy object is approximately 1.3 billion…",
+      "category": "science",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm",
+      "published_at": "2026-11-25T10:35:04.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/esa-euclid-space-telescope.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_c04p6e",
+      "headline": "In the Heart of Harlem, a New Museum Tells the Overlooked Story of the Civil Rights Movement in the North",
+      "summary": "The Urban Civil Rights Museum bills itself as the first museum to focus on the struggle for racial equality in the cities of the northern United States. It is also the first civil rights museum in New York City",
+      "category": "culture",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "flag": "🇺🇸"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/in-the-heart-of-harlem-a-new-museum-tells-the-overlooked-story-of-civil-rights-movement-in-the-north-180989934/",
+      "published_at": "2026-11-24T18:42:38.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/sEdHD0tgma_o3Y00C5uieCaNnig=/fit-in/1600x0/filters:focal(1250x940:1251x941)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/f6/ca/f6cac2cc-a67f-4da7-9329-65a717321340/ucrm_web-3.jpg",
+        "alt": "The Urban Civil Rights Museum in Harlem officially opened to the public on November 14.",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_1dkket2",
+      "headline": "Finding sharks unknown to science but familiar to fishers",
+      "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. A fisherman in Sri Lanka once promised David Ebert that if he came back the next…",
+      "category": "planet",
+      "country": {
+        "code": "LK",
+        "name": "Sri Lanka",
+        "flag": "🇱🇰"
+      },
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers/",
+      "published_at": "2026-12-02T08:24:38.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/11090839/1-Ebert-2017_Shark-Week-with-Frilled-Shark-scaled.jpg",
+        "alt": null,
+        "w": 2560,
+        "h": 1920
+      }
+    },
+    {
+      "id": "s_1nzr2hd",
+      "headline": "Small community projects are helping bring the world’s lost oyster reefs back",
+      "summary": "NEW ORLEANS, U.S. — For generations, families in Pointe-au-Chien, a coastal fishing community in the U.S. state of Louisiana, crushed oyster shells and mixed them into the mud walls of their palmetto huts. They also…",
+      "category": "people",
+      "country": null,
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/",
+      "published_at": "2026-12-01T09:30:50.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01072143/Cover_PAC_CRCL-1200x800.png",
+        "alt": null,
+        "w": 1200,
+        "h": 800
+      }
+    },
+    {
+      "id": "s_13rbmsk",
+      "headline": "London Cabbies Volunteer to Take Sick Children on Tour of the City’s Christmas Lights",
+      "summary": "For just a few hours, 28 London black cabs were transformed into festive sleighs as the drivers took sick children around the city to see its famous Christmas lights. Taxi drivers volunteered their time in mid-November…",
+      "category": "communities",
+      "country": {
+        "code": "GB",
+        "name": "United Kingdom",
+        "flag": "🇬🇧"
+      },
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+      "published_at": "2026-11-30T16:30:27.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/London-christmas-display-black-cab-unsplash.jpg",
+        "alt": null,
+        "w": 1125,
+        "h": 750
+      }
+    },
+    {
+      "id": "s_mj9fn8",
+      "headline": "When less is more: Researchers discover how losing DNA may drive evolution",
+      "summary": "University of Missouri researchers have discovered that fish living deep inside Mexican caves have lost more than their eyesight and pigmentation over generations. They've also lost thousands of pieces of their…",
+      "category": "animals",
+      "country": {
+        "code": "MX",
+        "name": "Mexico",
+        "flag": "🇲🇽"
+      },
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-dna-evolution.html",
+      "published_at": "2026-12-03T00:00:03.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://scx2.b-cdn.net/gfx/news/hires/2026/wes-warren-looking-at.jpg",
+        "alt": null,
+        "w": 2000,
+        "h": 1332
+      }
+    },
+    {
+      "id": "s_1dp6pgu",
+      "headline": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
+      "summary": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery challenges a classic…",
+      "category": "science",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
+      "published_at": "2026-11-27T01:05:56.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/uintatheres.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_ms9u7s",
+      "headline": "Almost 90 Years After Discovering a Ship Burial That Rewrote British History, Archaeologists Returned to Sutton Hoo. This Time, They Uncovered a Ghostly 'Sand Body'",
+      "summary": "Researchers with the \"Time Team\" series also found grave goods, including beads, tweezers, a knife and a brooch as well as evidence that a second person might have been buried in the same grave",
+      "category": "culture",
+      "country": {
+        "code": "GB",
+        "name": "United Kingdom",
+        "flag": "🇬🇧"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/almost-90-years-after-discovering-a-ship-burial-that-rewrote-british-history-archaeologists-returned-to-sutton-hoo-this-time-they-uncovered-a-ghostly-sand-body-180989932/",
+      "published_at": "2026-11-24T12:15:00.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/ArgJq5Eu0Zk3lZA2_jq8pybT1q0=/fit-in/1600x0/filters:focal(512x288:513x289)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a8/96/a896c997-4029-484b-8f3b-cc8773d34451/9zvebhiml7gewe85rrdy2x-1024-80png.webp",
+        "alt": "Archaeologists discovered the sand body in Garden Field cemetery at Sutton Hoo.",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_1a2hn5x",
+      "headline": "Lear’s macaw recovery may be stalling after two decades of growth in Brazil",
+      "summary": "The population of Lear’s macaw, a rare blue parrot found only in northeastern Brazil, may have stopped growing after two decades of recovery, a new census suggests. A team of biologists, park rangers and volunteers…",
+      "category": "planet",
+      "country": {
+        "code": "BR",
+        "name": "Brazil",
+        "flag": "🇧🇷"
+      },
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/11/lears-macaw-recovery-may-be-stalling-after-two-decades-of-growth-in-brazil/",
+      "published_at": "2026-11-30T09:27:43.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/30092536/Adobe-Express-file-3-scaled-1.jpg",
+        "alt": null,
+        "w": 2560,
+        "h": 1707
+      }
+    },
+    {
+      "id": "s_13mymiv",
+      "headline": "The City That Kicked Out Cars Before It Was Cool",
+      "summary": "As a taxi driver, Juan Barbosa should in theory be one of the strongest opponents of a crackdown on cars. But, puffing on a cigarette beside his vehicle on a sultry August afternoon, the inhabitant of Pontevedra, Spain…",
+      "category": "communities",
+      "country": {
+        "code": "ES",
+        "name": "Spain",
+        "flag": "🇪🇸"
+      },
+      "source": "Reasons to be Cheerful",
+      "url": "https://reasonstobecheerful.world/pontevedra-car-free-city/",
+      "published_at": "2026-11-23T08:00:33.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/shutterstock_2220850897-scaled.jpg",
+        "alt": null,
+        "w": 1800,
+        "h": 1200
+      }
+    },
+    {
+      "id": "s_1b40014",
+      "headline": "Vending Machine Lets Anyone in the Country Volunteer to Distribute Aid to Homeless",
+      "summary": "In a viral video, a man and his dog walk up to what appears to be a red Amazon postal locker, but instead of pulling out a parcel, he pulls out a blanket, a meal, and a bag of dog food. The man was a homeless resident…",
+      "category": "animals",
+      "country": null,
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless/",
+      "published_at": "2026-11-27T19:30:37.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-BeHeard-Movement-via-Instagram.jpg",
+        "alt": null,
+        "w": 1400,
+        "h": 716
+      }
+    },
+    {
+      "id": "s_9hotfa",
+      "headline": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+      "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns…",
+      "category": "science",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "published_at": "2026-12-02T11:57:59.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/brain-computer-interface-neural-headset-computer-controller.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_12b0gm9",
+      "headline": "A Ten-Foot-Tall 'Vampire' Camel With Fang-Like Teeth Roamed North America 9 Million to 12 Million Years Ago, Fossil Analysis Suggests",
+      "summary": "Researchers unearthed the fossils decades ago in Texas, Oklahoma and Nebraska. Only males seem to have had the giant, curved canines, so the animals probably used them to fight off predators and compete for mates",
+      "category": "culture",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "flag": "🇺🇸"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/researchers-discover-a-prehistoric-vampire-camel-species-in-an-old-museum-collection-180989970/",
+      "published_at": "2026-12-02T20:26:09.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/iH11epVzTOSQvD1lAHSINvcmaug=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/92/9a/929ad920-96da-4012-a49a-d84e04b3eea5/smithsonian_feature_images_34.png",
+        "alt": "Despite its intimidating appearance, Vampyrocamelus&amp;nbsp;welshi&amp;nbsp;probably was a herbivore.",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_1vhbqqw",
+      "headline": "DART shaved 33 minutes off Dimorphos's orbit. Now Hera shows the crater",
+      "summary": "A clearly visible crater, approximately the size of the hemisphere impacted by DART. The photographs, captured by the European Hera spacecraft and unveiled for the first time in Berlin by ESA, the European Space Agency…",
+      "category": "planet",
+      "country": {
+        "code": "DE",
+        "name": "Germany",
+        "flag": "🇩🇪"
+      },
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-dart-minutes-dimorphos-orbit-hera.html",
+      "published_at": "2026-12-02T18:20:02.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://scx2.b-cdn.net/gfx/news/2026/first-look-at-the-defl.jpg",
+        "alt": null,
+        "w": 1280,
+        "h": 680
+      }
+    },
+    {
+      "id": "s_l3qgoi",
+      "headline": "Broken corridors, shrinking forests leave India’s elephants under pressure",
+      "summary": "DEHRADUN, Uttarakhand, India — One monsoon evening in northeast India, as dusk fell over rice fields near a village, a group of around 90 elephants gathered just below a railway track, readying to cross. Elephants know…",
+      "category": "communities",
+      "country": {
+        "code": "IN",
+        "name": "India",
+        "flag": "🇮🇳"
+      },
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/broken-corridors-shrinking-forests-leave-indias-elephants-under-pressure/",
+      "published_at": "2026-12-01T21:44:05.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01140854/2.-Hazardous-crossing-Dhenkanal-Odisha-pic-by-Dhritiman-Mukherjee-2-1200x800.jpg",
+        "alt": null,
+        "w": 1200,
+        "h": 800
+      }
+    },
+    {
+      "id": "s_pp67o4",
+      "headline": "What to feed birds in winter to keep your feeder busy until spring",
+      "summary": "There’s something about a frosty morning that makes you want to look after the small creatures outside your window. The grass is stiff and white, your breath hangs in the air when you step out with the recycling, and…",
+      "category": "animals",
+      "country": null,
+      "source": "The Optimist Daily",
+      "url": "https://www.optimistdaily.com/2026/12/what-to-feed-birds-in-winter-to-keep-your-feeder-busy-until-spring/",
+      "published_at": "2026-12-02T00:00:50.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.optimistdaily.com/wp-content/uploads/the-european-robin-erithacus-rubecula-Depositphotos_34676653_XL-scaled.jpg",
+        "alt": null,
+        "w": 2048,
+        "h": 1573
+      }
+    },
+    {
+      "id": "s_15kyets",
+      "headline": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+      "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially…",
+      "category": "science",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+      "published_at": "2026-11-28T13:44:12.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/longevity-anti-aging-beauty-skincare.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_k13u4s",
+      "headline": "Meet Earth's New 'Mini-Moon' 2026 QQ8, a Six-Foot-Wide Asteroid That's Temporarily Circling Our Planet",
+      "summary": "An astronomer first spotted the object in August, but scientists needed several weeks to determine whether it was natural or human-made. Earth's gravity captured 2026 QQ8 in April, and the space rock will leave us in…",
+      "category": "culture",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "flag": "🇺🇸"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/meet-earths-new-mini-moon-2026-qq8-a-six-foot-wide-asteroid-thats-temporarily-circling-our-planet-180989938/",
+      "published_at": "2026-11-25T14:00:00.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/FT_bXl8P-OuUHMK2B2t7zrt39bE=/fit-in/1600x0/filters:focal(513x342:514x343)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a7/d5/a7d5befd-b0a5-4ccd-ad1b-207e488de380/asteroid.jpg",
+        "alt": "An artist&amp;#39;s concept of asteroids near Earth",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_1w1n0b6",
+      "headline": "Five Fixes for Fresh Water Access",
+      "summary": "Wool that desalinates saltwater, paint that harvests dew, sponges that pull water from air: five fixes for the 2.1 billion people without safe water.",
+      "category": "planet",
+      "country": null,
+      "source": "Anthropocene",
+      "url": "https://www.anthropocenemagazine.org/2026/11/five-fixes-for-fresh-water-access/?utm_source=rss&utm_medium=rss&utm_campaign=five-fixes-for-fresh-water-access",
+      "published_at": "2026-11-14T00:04:04.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.anthropocenemagazine.org/wp-content/uploads/2024/10/dripping-water2-1.gif",
+        "alt": "The air contains 6x more water than all the world&#039;s rivers. Here’s how to harvest it.",
+        "w": 795,
+        "h": 525
+      }
+    },
+    {
+      "id": "s_1s9udih",
+      "headline": "Small Town Gets a Superhero: ‘Banana Man’ Peels Around on a Bike Leaving Smiles in His Wake",
+      "summary": "Baltimore has a Batman. Long Beach has a Spiderman. Now, Linton, Indiana, has a Banana Man—and his greatest appeal is bringing the town together. Banana Man began popping up around town a few months ago. Videos that…",
+      "category": "communities",
+      "country": null,
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/",
+      "published_at": "2026-11-28T13:19:37.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Banana-Man-of-Linton-Indiana.jpg",
+        "alt": null,
+        "w": 1400,
+        "h": 750
+      }
+    },
+    {
+      "id": "s_12028n1",
+      "headline": "Debunking 3 winter animal myths about bears, birds and squirrels",
+      "summary": "Every winter, the same small stories come back out with the scarves and the snow shovels. Bears curl up in October and sleep until spring. Birds flee south because they hate the cold. Squirrels bury thousands of nuts…",
+      "category": "animals",
+      "country": null,
+      "source": "The Optimist Daily",
+      "url": "https://www.optimistdaily.com/2026/12/debunking-3-winter-animal-myths-about-bears-birds-and-squirrels/",
+      "published_at": "2026-12-01T00:00:28.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.optimistdaily.com/wp-content/uploads/selective-focus-cute-squirrel-sitting-Depositphotos_178556948_S.jpg",
+        "alt": null,
+        "w": 1000,
+        "h": 667
+      }
+    },
+    {
+      "id": "s_1wi2rat",
+      "headline": "Why damaged nerves struggle to heal may come down to a single protein",
+      "summary": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new…",
+      "category": "science",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+      "published_at": "2026-11-29T00:58:19.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/neurons-electrical-signal-regeneration.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_1c2vg2t",
+      "headline": "Located in a Massive Old Meat Market, the Newly Reopened London Museum Tells the City's Story 'in All Its Grit and Glitter'",
+      "summary": "At the world's largest city museum, seven million objects—from Roman mosaics to gargantuan sewage clogs and glittering jewels—tell thousands of years of London's history, ranging from the grotesque to the gorgeous",
+      "category": "culture",
+      "country": {
+        "code": "GB",
+        "name": "United Kingdom",
+        "flag": "🇬🇧"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/located-in-a-massive-old-meat-market-the-newly-reopened-london-museum-tells-the-citys-story-in-all-its-grit-and-glitter-180989961/",
+      "published_at": "2026-12-01T18:57:27.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/yI6DT-5r_lJhWVMUsW6sTcx-02c=/fit-in/1600x0/filters:focal(5536x2689:5537x2690)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/6d/61/6d612c4f-f71b-448b-aea5-cda3c9932146/hero_london_museum_smithfield_huftoncrow_19.jpg",
+        "alt": "The London Museum opened to the public last week in the newly renovated Smithfield Market.",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_1zaicy",
+      "headline": "Ice at Mars’ north pole is far cleaner than scientists thought",
+      "summary": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated…",
+      "category": "planet",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+      "published_at": "2026-11-29T12:55:28.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/perspective-view-of-mars-north-polar-ice-cap.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_kctjhx",
+      "headline": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
+      "summary": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team of scientists…",
+      "category": "science",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+      "published_at": "2026-11-27T10:01:39.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/narwhal-monodon-monoceros.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_1vwe7md",
+      "headline": "These Five Objects Help Explain How a Medici Duke Turned Renaissance Art Into the Ultimate Political Power Play",
+      "summary": "Drawn entirely from the holdings of the Wallace Collection in London, a new five-object exhibition traces how Cosimo I de' Medici transformed himself from an unlikely teenage Duke of Florence into the first Grand Duke…",
+      "category": "culture",
+      "country": {
+        "code": "GB",
+        "name": "United Kingdom",
+        "flag": "🇬🇧"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/these-five-objects-help-explain-how-a-medici-duke-turned-renaissance-art-into-the-ultimate-political-power-play-180989957/",
+      "published_at": "2026-12-01T13:10:00.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/ux_dh1DCDx8dAADLbKubTTPiBGs=/fit-in/1600x0/filters:focal(931x647:932x648)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/88/85/88855629-1430-4df9-8aab-41c9774e4927/workshop_of_flaminio_fontana_wine_cooler_1574__wallace_collection.jpg",
+        "alt": "A 1574 earthenware wine cooler from the workshop of Flaminio Fontana, showing a dramatic painted naval battle surrounded by fantastical creatures and classical motifs",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_15mhbr7",
+      "headline": "Human-Caused Climate Change Made This Year's Record-Breaking 'Super' El Niño Six Times More Likely, Computer Simulations Suggest",
+      "summary": "The naturally occurring climate swing is extremely strong this season, and our warming world might be partially to blame, according to a new study. But computer models of the climate do not perfectly capture what…",
+      "category": "planet",
+      "country": null,
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/human-caused-climate-change-made-this-years-record-breaking-super-el-nino-six-times-more-likely-computer-simulations-suggest-180989962/",
+      "published_at": "2026-12-02T15:00:00.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/LuZ39TX8p0rk4cafYFrcwGaDIuc=/fit-in/1600x0/filters:focal(4000x3010:4001x3011)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d4/78/d47833a9-fe1e-48fd-b379-4cdcb67cc57e/md-hasanuzzaman-himel-mz278sna2ek-unsplash.jpg",
+        "alt": "The current El Ni&amp;ntilde;o event probably helped fuel drought conditions in certain corners of the globe.",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_1d3aqj3",
+      "headline": "For decades, scientists may have misunderstood how brain cells work",
+      "summary": "A major new study challenges a long-standing assumption about how the brain works, revealing that most neurons are versatile multitaskers rather than highly specialized workers. By analyzing recordings from 43 regions…",
+      "category": "science",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
+      "published_at": "2026-11-26T21:36:09.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/brain-neurons-complex-structure.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_1fhw2sm",
+      "headline": "While Exploring a 500-Year-Old Shipwreck Off the Coast of Sweden, Underwater Archaeologists Discovered Medieval Chain Mail That May Have Belonged to German Mercenaries",
+      "summary": "\"Gribshunden\" was the \"floating castle\" of King Hans of Denmark and Norway. It exploded and sank in 1495, but the Baltic Sea's low salinity has kept contents remarkably well preserved",
+      "category": "culture",
+      "country": {
+        "code": "DE",
+        "name": "Germany",
+        "flag": "🇩🇪"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/while-exploring-a-500-year-old-shipwreck-off-the-coast-of-sweden-underwater-archaeologists-discovered-medieval-chain-mail-that-may-have-belonged-to-german-mercenaries-180989944/",
+      "published_at": "2026-11-25T20:44:21.000Z",
+      "read_minutes": 2,
+      "image": null
+    },
+    {
+      "id": "s_1xkibri",
+      "headline": "Chemists find that bond-breaking reactions have a surprising preference for loops",
+      "summary": "Enzymes called esterases can break down polymers, such as plastics, by cleaving ester bonds that hold the polymers together. MIT chemists have now discovered that these enzymes, and other ester-cleaving reagents, are…",
+      "category": "science",
+      "country": null,
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-chemists-bond-reactions-loops.html",
+      "published_at": "2026-12-02T23:20:06.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://scx2.b-cdn.net/gfx/news/2026/chemists-find-that-bon.jpg",
+        "alt": null,
+        "w": 1280,
+        "h": 853
+      }
+    },
+    {
+      "id": "s_129jvt1",
+      "headline": "Inside Bolivia's Newly Restored 'Sistine Chapel of the Andes,' Centuries-Old Murals Tell Biblical Stories With Andean Imagery",
+      "summary": "Located nearly 13,000 feet above sea level on Bolivia’s high plateau, the Santiago de Curahuara de Carangas church depicts guinea pigs at the Last Supper and magi riding llamas",
+      "category": "culture",
+      "country": {
+        "code": "BO",
+        "name": "Bolivia",
+        "flag": "🇧🇴"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/inside-bolivia-newly-restored-sistine-chapel-of-the-andes-centuries-old-murals-tell-biblical-stories-with-andean-imagery-180989925/",
+      "published_at": "2026-11-23T18:59:43.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/ruMGEBAWdsEehhmKmRoNCyt6Z2U=/fit-in/1600x0/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a3/4d/a34d87ee-754a-4713-98e1-5b7a65b211d3/gettyimages-558033311.jpg",
+        "alt": "Restorers are finishing a six-month renovation at the Santiago de Curahuara de Carangas Church, which will reopen with a celebratory mass on December 15.",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_t304a3",
+      "headline": "The making of a record-breaking magnet",
+      "summary": "Berkeley Lab researchers built a 6-tesla class, high-temperature superconducting dipole magnet, the strongest of its kind. The achievement offers a new blueprint for developing advanced magnets for high-energy physics…",
+      "category": "science",
+      "country": null,
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-magnet.html",
+      "published_at": "2026-12-02T22:10:01.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://scx2.b-cdn.net/gfx/news/2026/the-making-of-a-record.jpg",
+        "alt": null,
+        "w": 1280,
+        "h": 807
+      }
+    },
+    {
+      "id": "s_1alwflo",
+      "headline": "First 4D electron microscopy videos show nanoparticles changing shape in liquid",
+      "summary": "A nanoparticle changing shape in liquid can be hard to understand from a flat image. Researchers have developed an automated imaging method that captures its structure in three dimensions and tracks how it changes over…",
+      "category": "science",
+      "country": null,
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-4d-electron-microscopy-videos-nanoparticles.html",
+      "published_at": "2026-12-03T00:40:06.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://scx2.b-cdn.net/gfx/news/2026/researchers-capture-na.jpg",
+        "alt": null,
+        "w": 1280,
+        "h": 553
+      }
+    }
+  ]
+}
