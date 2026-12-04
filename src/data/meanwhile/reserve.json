@@ -588,6 +588,30 @@
     "score": 5
   },
   {
+    "id": "s_1x4wsea",
+    "headline": "Over 100 Cave Bear Skeletons Found in ‘Sensational’ Discovery by Alpine Guide",
+    "summary": "The “sensational” discovery of a cave containing the skeletons of over 100 extinct cave bears has been revealed by local authorities. Kept secret to prevent looting, the incredible assemblage of thousands of bones will…",
+    "category": "science",
+    "country": null,
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
+    "published_at": "2026-11-19T12:30:10.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_gp68l8",
+    "headline": "Students Fighting to Save Poached Plant Species That Only Exists Near Their Campus",
+    "summary": "Scientists at Santa Clara University are sparing no effort to save a one-of-a-kind wildflower as unique as their county. Commonly known as the Santa Clara Valley “liveforever,” this flowering succulent is a vital food…",
+    "category": "animals",
+    "country": null,
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus/",
+    "published_at": "2026-11-18T19:30:50.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
     "id": "s_v3u27u",
     "headline": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
     "summary": "More than a mile beneath the surface of the Red Sea, scientists have discovered rare underwater lakes that could reveal secrets about Earth's ancient oceans and the possibility of alien life. Known as brine pools, these…",
@@ -672,18 +696,6 @@
     "score": 4
   },
   {
-    "id": "s_1x4wsea",
-    "headline": "Over 100 Cave Bear Skeletons Found in ‘Sensational’ Discovery by Alpine Guide",
-    "summary": "The “sensational” discovery of a cave containing the skeletons of over 100 extinct cave bears has been revealed by local authorities. Kept secret to prevent looting, the incredible assemblage of thousands of bones will…",
-    "category": "science",
-    "country": null,
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
-    "published_at": "2026-11-19T12:30:10.000Z",
-    "read_minutes": 2,
-    "score": 4
-  },
-  {
     "id": "s_19lgpfl",
     "headline": "First Human Trial to Slash Bad Cholesterol by 50% With One Injection of CRISPR Gene-Editing Therapy",
     "summary": "A one-time infusion of CRISPR gene editing therapy slashed dangerous cholesterol by 52%, with the patients still experiencing the benefit 12 months after initial treatment, and without side effects. The Cleveland Clinic…",
@@ -728,18 +740,6 @@
     "source": "Smithsonian",
     "url": "https://www.smithsonianmag.com/smart-news/the-bloomsbury-groups-vanessa-bell-and-duncan-grant-tangled-their-art-and-lives-together-for-decades-a-final-sketch-of-bell-on-her-deathbed-just-resurfaced-after-60-years-180989874/",
     "published_at": "2026-11-16T21:28:51.000Z",
-    "read_minutes": 2,
-    "score": 4
-  },
-  {
-    "id": "s_gp68l8",
-    "headline": "Students Fighting to Save Poached Plant Species That Only Exists Near Their Campus",
-    "summary": "Scientists at Santa Clara University are sparing no effort to save a one-of-a-kind wildflower as unique as their county. Commonly known as the Santa Clara Valley “liveforever,” this flowering succulent is a vital food…",
-    "category": "animals",
-    "country": null,
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus/",
-    "published_at": "2026-11-18T19:30:50.000Z",
     "read_minutes": 2,
     "score": 4
   },
@@ -2868,26 +2868,14 @@
     "score": 4
   },
   {
-    "id": "s_vwzjce",
-    "headline": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-    "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed…",
-    "category": "science",
+    "id": "s_9pf6ia",
+    "headline": "Galileo may have built a remarkable telescope that history forgot",
+    "summary": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the…",
+    "category": "culture",
     "country": null,
     "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
-    "published_at": "2026-12-02T03:25:23.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_bv6grj",
-    "headline": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
-    "summary": "Positrons are the antimatter counterpart of an electron. Physicists trapped a positron and cooled it to temperatures near absolute zero. Positron is suspended in a wall-free trap, safely separated from ordinary matter…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
-    "published_at": "2026-11-25T10:06:22.000Z",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
+    "published_at": "2026-12-03T01:50:52.000Z",
     "read_minutes": 2,
     "score": 3
   },
@@ -2916,6 +2904,30 @@
     "source": "Smithsonian",
     "url": "https://www.smithsonianmag.com/smart-news/peggy-guggenheims-first-art-gallery-lasted-just-18-months-but-its-21-exhibitions-showed-a-multitude-of-modern-art-masterpieces-180989930/",
     "published_at": "2026-11-23T21:39:51.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_vwzjce",
+    "headline": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+    "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+    "published_at": "2026-12-02T03:25:23.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_bv6grj",
+    "headline": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
+    "summary": "Positrons are the antimatter counterpart of an electron. Physicists trapped a positron and cooled it to temperatures near absolute zero. Positron is suspended in a wall-free trap, safely separated from ordinary matter…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
+    "published_at": "2026-11-25T10:06:22.000Z",
     "read_minutes": 2,
     "score": 3
   },
@@ -5044,22 +5056,6 @@
     "source": "Good News Network",
     "url": "https://www.goodnewsnetwork.org/duck-becomes-emotional-support-animal-to-unexpectedly-heal-a-golden-retriever-watch/",
     "published_at": "2026-08-12T17:50:14.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_79gam3",
-    "headline": "Fishing Guide Dials 911 for Entangled Manatee, Leading to Rescue While Calf Watches",
-    "summary": "A manatee is swimming free again thanks to a fishing guide who reported the animal tangled in crab trap lines, and the Georgia and Florida wildlife experts who raced to the scene. The drama played out over two days last…",
-    "category": "animals",
-    "country": {
-      "code": "US",
-      "name": "United States",
-      "flag": "🇺🇸"
-    },
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/fishing-guide-helps-save-entangled-manatee-while-calf-watches/",
-    "published_at": "2026-08-12T11:00:31.000Z",
     "read_minutes": 2,
     "score": 2
   }
