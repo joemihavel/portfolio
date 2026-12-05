@@ -588,6 +588,30 @@
     "score": 5
   },
   {
+    "id": "s_19lgpfl",
+    "headline": "First Human Trial to Slash Bad Cholesterol by 50% With One Injection of CRISPR Gene-Editing Therapy",
+    "summary": "A one-time infusion of CRISPR gene editing therapy slashed dangerous cholesterol by 52%, with the patients still experiencing the benefit 12 months after initial treatment, and without side effects. The Cleveland Clinic…",
+    "category": "science",
+    "country": null,
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/first-human-trial-to-slash-bad-cholesterol-by-50pt-with-one-crispr-injection/",
+    "published_at": "2026-11-21T14:24:30.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_16ruh0o",
+    "headline": "Community Steps Up to Replace Teen Business Owner’s Stolen Landscaping Equipment",
+    "summary": "When a Kansas business owner suffered the theft of some $20,000 in landscaping machinery, his community raised money to replace all of it. Sonny Gallardo started a landscape company when he was just in 6th grade. The…",
+    "category": "communities",
+    "country": null,
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/community-steps-up-to-replace-teen-business-owners-stolen-landscaping-equipment/",
+    "published_at": "2026-11-20T16:00:53.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
     "id": "s_1x4wsea",
     "headline": "Over 100 Cave Bear Skeletons Found in ‘Sensational’ Discovery by Alpine Guide",
     "summary": "The “sensational” discovery of a cave containing the skeletons of over 100 extinct cave bears has been revealed by local authorities. Kept secret to prevent looting, the incredible assemblage of thousands of bones will…",
@@ -608,6 +632,170 @@
     "source": "Good News Network",
     "url": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus/",
     "published_at": "2026-11-18T19:30:50.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_1cpdun6",
+    "headline": "Tiny Pacific seabird bounces back 300-fold on vital breeding island after nearly half a century",
+    "summary": "Seabirds often conjure images of large birds like seagulls, penguins and albatross with their record wingspans. But not all seabirds are big. Meet the Peruvian diving petrel (Pelecanoides garnotii): Though smaller than…",
+    "category": "animals",
+    "country": {
+      "code": "PE",
+      "name": "Peru",
+      "flag": "🇵🇪"
+    },
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/tiny-pacific-seabird-bounces-back-300-fold-on-vital-breeding-island-after-nearly-half-a-century/",
+    "published_at": "2026-12-03T09:53:11.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_1i1ctbo",
+    "headline": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+    "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+    "published_at": "2026-12-04T16:48:15.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_9q4lkj",
+    "headline": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+    "summary": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
+    "published_at": "2026-12-03T14:58:39.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_9hotfa",
+    "headline": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+    "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+    "published_at": "2026-12-02T11:57:59.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_8wi9js",
+    "headline": "Lab-grown human embryo models have a surprising problem",
+    "summary": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
+    "published_at": "2026-12-03T08:18:01.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_15kyets",
+    "headline": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+    "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+    "published_at": "2026-11-28T13:44:12.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_1wi2rat",
+    "headline": "Why damaged nerves struggle to heal may come down to a single protein",
+    "summary": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+    "published_at": "2026-11-29T00:58:19.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_kctjhx",
+    "headline": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
+    "summary": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team of scientists…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+    "published_at": "2026-11-27T10:01:39.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_woh0du",
+    "headline": "Microbial community successfully engineered to convert biomass into platform chemicals",
+    "summary": "Converting tough plant matter can require harsh chemical treatments and expensive added enzymes in order to access the energy stored within its cell walls. However, anaerobic fungi—like the kind in the guts of some…",
+    "category": "science",
+    "country": null,
+    "source": "Phys.org",
+    "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
+    "published_at": "2026-12-05T13:00:01.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_hg8kxs",
+    "headline": "Nanocrystal vibrations help turn near-infrared light into visible light at record efficiency",
+    "summary": "A research team led by Professor Lu Haipeng, associate professor of the Department of Chemistry at The Hong Kong University of Science and Technology (HKUST), has developed a lead-free system that uses vibrations within…",
+    "category": "science",
+    "country": null,
+    "source": "Phys.org",
+    "url": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html",
+    "published_at": "2026-12-04T20:40:04.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_xyzal3",
+    "headline": "First known recording of a deep-sea anglerfish feeding reveals how it devours its prey",
+    "summary": "Deep-sea anglerfish are canny creatures. Females are ambush predators that use a glowing lure to draw unsuspecting prey within reach of their jaws. But much of what we know about how they catch and swallow their meals…",
+    "category": "science",
+    "country": null,
+    "source": "Phys.org",
+    "url": "https://phys.org/news/2026-12-deep-sea-anglerfish-reveals-devours.html",
+    "published_at": "2026-12-04T18:30:03.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_13mbn2a",
+    "headline": "The World's Largest Wildlife Bridge Opens Near Los Angeles. It Should Help Pumas Bounce Back From the Brink of Local Extinction",
+    "summary": "The Wallis Annenberg Wildlife Crossing is a nearly 13-acre bridge that will help animals travel across a deadly eight-lane stretch of Highway 101 around 33 miles from downtown L.A.",
+    "category": "animals",
+    "country": null,
+    "source": "Smithsonian",
+    "url": "https://www.smithsonianmag.com/smart-news/the-worlds-largest-wildlife-bridge-opens-near-los-angeles-it-should-help-pumas-bounce-back-from-the-brink-of-local-extinction-180989982/",
+    "published_at": "2026-12-04T18:58:41.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_k13u4s",
+    "headline": "Meet Earth's New 'Mini-Moon' 2026 QQ8, a Six-Foot-Wide Asteroid That's Temporarily Circling Our Planet",
+    "summary": "An astronomer first spotted the object in August, but scientists needed several weeks to determine whether it was natural or human-made. Earth's gravity captured 2026 QQ8 in April, and the space rock will leave us in…",
+    "category": "culture",
+    "country": {
+      "code": "US",
+      "name": "United States",
+      "flag": "🇺🇸"
+    },
+    "source": "Smithsonian",
+    "url": "https://www.smithsonianmag.com/smart-news/meet-earths-new-mini-moon-2026-qq8-a-six-foot-wide-asteroid-thats-temporarily-circling-our-planet-180989938/",
+    "published_at": "2026-11-25T14:00:00.000Z",
     "read_minutes": 2,
     "score": 4
   },
@@ -692,18 +880,6 @@
     "source": "Smithsonian",
     "url": "https://www.smithsonianmag.com/smart-news/see-stunning-images-of-the-universe-captured-by-europes-euclid-space-telescope-which-is-buildling-the-biggest-3d-map-of-the-cosmos-180989884/",
     "published_at": "2026-11-18T16:32:47.000Z",
-    "read_minutes": 2,
-    "score": 4
-  },
-  {
-    "id": "s_19lgpfl",
-    "headline": "First Human Trial to Slash Bad Cholesterol by 50% With One Injection of CRISPR Gene-Editing Therapy",
-    "summary": "A one-time infusion of CRISPR gene editing therapy slashed dangerous cholesterol by 52%, with the patients still experiencing the benefit 12 months after initial treatment, and without side effects. The Cleveland Clinic…",
-    "category": "science",
-    "country": null,
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/first-human-trial-to-slash-bad-cholesterol-by-50pt-with-one-crispr-injection/",
-    "published_at": "2026-11-21T14:24:30.000Z",
     "read_minutes": 2,
     "score": 4
   },
@@ -2868,6 +3044,74 @@
     "score": 4
   },
   {
+    "id": "s_1oclhja",
+    "headline": "How dogs process human speech: consonants first, just like us",
+    "summary": "People talk to dogs constantly. We narrate walks, ask questions we don’t expect answers to and repeat the same few phrases dozens of times a day. Most of us assume the dog catches a familiar word here and there along…",
+    "category": "animals",
+    "country": {
+      "code": "US",
+      "name": "United States",
+      "flag": "🇺🇸"
+    },
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/how-dogs-process-human-speech-consonants-first-just-like-us/",
+    "published_at": "2026-12-04T00:00:14.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_waz7w6",
+    "headline": "410 rope bridges for sloths are reconnecting Costa Rica’s canopy",
+    "summary": "Cameras watching a sample of the roughly 410 rope bridges for sloths on Costa Rica’s Caribbean coast have recorded more than 22,000 wildlife crossings, according to the Sloth Conservation Foundation, which installed…",
+    "category": "animals",
+    "country": {
+      "code": "CR",
+      "name": "Costa Rica",
+      "flag": "🇨🇷"
+    },
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/410-rope-bridges-for-sloths-are-reconnecting-costa-ricas-canopy/",
+    "published_at": "2026-12-03T00:00:14.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_pp67o4",
+    "headline": "What to feed birds in winter to keep your feeder busy until spring",
+    "summary": "There’s something about a frosty morning that makes you want to look after the small creatures outside your window. The grass is stiff and white, your breath hangs in the air when you step out with the recycling, and…",
+    "category": "animals",
+    "country": null,
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/what-to-feed-birds-in-winter-to-keep-your-feeder-busy-until-spring/",
+    "published_at": "2026-12-02T00:00:50.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_12028n1",
+    "headline": "Debunking 3 winter animal myths about bears, birds and squirrels",
+    "summary": "Every winter, the same small stories come back out with the scarves and the snow shovels. Bears curl up in October and sleep until spring. Birds flee south because they hate the cold. Squirrels bury thousands of nuts…",
+    "category": "animals",
+    "country": null,
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/debunking-3-winter-animal-myths-about-bears-birds-and-squirrels/",
+    "published_at": "2026-12-01T00:00:28.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_vwzjce",
+    "headline": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+    "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+    "published_at": "2026-12-02T03:25:23.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
     "id": "s_9pf6ia",
     "headline": "Galileo may have built a remarkable telescope that history forgot",
     "summary": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the…",
@@ -2876,6 +3120,62 @@
     "source": "ScienceDaily",
     "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
     "published_at": "2026-12-03T01:50:52.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_1wdo8as",
+    "headline": "Human gut microbiomes may be simpler than we thought",
+    "summary": "Perhaps you've considered the microbiome of an animal's gut a hopelessly complicated thing. This is understandable; many scientists have thought the same. But with mathematical modeling, Yale's Purushottam Dixit and his…",
+    "category": "animals",
+    "country": null,
+    "source": "Phys.org",
+    "url": "https://phys.org/news/2026-12-human-gut-microbiomes-simpler-thought.html",
+    "published_at": "2026-12-04T20:20:02.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_1h1nmjb",
+    "headline": "Physicists observe the 'time reflection' of optical light for the first time in the lab",
+    "summary": "Most people are familiar with reflections that occur at a surface, such as a mirror. But under very specific conditions, the reflection of a wave can also happen in time—without ever hitting a surface. Scientists have…",
+    "category": "science",
+    "country": null,
+    "source": "Phys.org",
+    "url": "https://phys.org/news/2026-12-physicists-optical-lab.html",
+    "published_at": "2026-12-04T17:30:01.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_1vwe7md",
+    "headline": "These Five Objects Help Explain How a Medici Duke Turned Renaissance Art Into the Ultimate Political Power Play",
+    "summary": "Drawn entirely from the holdings of the Wallace Collection in London, a new five-object exhibition traces how Cosimo I de' Medici transformed himself from an unlikely teenage Duke of Florence into the first Grand Duke…",
+    "category": "culture",
+    "country": {
+      "code": "GB",
+      "name": "United Kingdom",
+      "flag": "🇬🇧"
+    },
+    "source": "Smithsonian",
+    "url": "https://www.smithsonianmag.com/smart-news/these-five-objects-help-explain-how-a-medici-duke-turned-renaissance-art-into-the-ultimate-political-power-play-180989957/",
+    "published_at": "2026-12-01T13:10:00.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_1fhw2sm",
+    "headline": "While Exploring a 500-Year-Old Shipwreck Off the Coast of Sweden, Underwater Archaeologists Discovered Medieval Chain Mail That May Have Belonged to German Mercenaries",
+    "summary": "\"Gribshunden\" was the \"floating castle\" of King Hans of Denmark and Norway. It exploded and sank in 1495, but the Baltic Sea's low salinity has kept contents remarkably well preserved",
+    "category": "culture",
+    "country": {
+      "code": "DE",
+      "name": "Germany",
+      "flag": "🇩🇪"
+    },
+    "source": "Smithsonian",
+    "url": "https://www.smithsonianmag.com/smart-news/while-exploring-a-500-year-old-shipwreck-off-the-coast-of-sweden-underwater-archaeologists-discovered-medieval-chain-mail-that-may-have-belonged-to-german-mercenaries-180989944/",
+    "published_at": "2026-11-25T20:44:21.000Z",
     "read_minutes": 2,
     "score": 3
   },
@@ -2904,18 +3204,6 @@
     "source": "Smithsonian",
     "url": "https://www.smithsonianmag.com/smart-news/peggy-guggenheims-first-art-gallery-lasted-just-18-months-but-its-21-exhibitions-showed-a-multitude-of-modern-art-masterpieces-180989930/",
     "published_at": "2026-11-23T21:39:51.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_vwzjce",
-    "headline": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-    "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
-    "published_at": "2026-12-02T03:25:23.000Z",
     "read_minutes": 2,
     "score": 3
   },
@@ -4772,290 +5060,6 @@
     "source": "Anthropocene",
     "url": "https://www.anthropocenemagazine.org/2026/07/the-overlooked-wiring-problem-in-the-clean-energy-transition/?utm_source=rss&utm_medium=rss&utm_campaign=to-electrify-everything-should-we-plug-in-to-dc-power",
     "published_at": "2026-07-07T13:00:53.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1201of4",
-    "headline": "Scientists built a solar reactor that eats plastic bottles and burps out clean hydrogen . . .at scale.",
-    "summary": "A Cambridge University team made the device with simple materials using a paint sprayer—offering a possible dual fix for plastic pollution and dirty hydrogen production",
-    "category": "planet",
-    "country": null,
-    "source": "Anthropocene",
-    "url": "https://www.anthropocenemagazine.org/2026/07/scientists-built-a-solar-reactor-that-eats-plastic-bottles-and-burps-out-clean-hydrogen-at-scale/?utm_source=rss&utm_medium=rss&utm_campaign=sunlight-transforms-plastic-waste-into-hydrogen-fuel",
-    "published_at": "2026-07-02T12:00:23.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_qxswdi",
-    "headline": "Mysterious waves sweeping across your brain may help turn sensory chaos into what you see",
-    "summary": "Traveling electrical waves sweeping across the brain may help determine what we notice, predict what comes next, and construct our internal picture of the world. Researchers now argue that these waves aren't just…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/08/260816044827.htm",
-    "published_at": "2026-08-18T16:40:57.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1ht8r9c",
-    "headline": "Tiny 1.7-billion-year-old fossils could reveal how complex life began",
-    "summary": "Scientists are searching some of Earth’s oldest rocks for tiny fossils that could reveal how simple microbial life made the extraordinary leap toward plants, animals, and other complex organisms. Solving that ancient…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/08/260815064811.htm",
-    "published_at": "2026-08-17T12:40:17.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1la1adw",
-    "headline": "COVID-19 awakens dormant viruses — and one is linked to long COVID",
-    "summary": "COVID-19 can reactivate dormant viruses hiding in the body, including Epstein-Barr, cytomegalovirus, and several herpes viruses. One poorly understood viral family was strongly associated with long COVID and lasting…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/08/260814011034.htm",
-    "published_at": "2026-08-16T03:03:05.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1nzxd98",
-    "headline": "A surprising brain discovery could help explain why we overeat fatty foods",
-    "summary": "A protein inside appetite-controlling brain cells may play an important role in preventing overeating and obesity, particularly when high-fat foods are readily available. Unexpected differences between males and females…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/08/260813045531.htm",
-    "published_at": "2026-08-13T09:42:51.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_zandd8",
-    "headline": "Honeybees struggle to gather nectar in August, direct measurements reveal",
-    "summary": "Letting late-summer weeds grow could help honeybees when they find it most challenging to gather nectar, according to new research published in the journal, Functional Ecology.",
-    "category": "science",
-    "country": null,
-    "source": "Phys.org",
-    "url": "https://phys.org/news/2026-08-honeybees-struggle-nectar-august-reveal.html",
-    "published_at": "2026-08-20T04:10:01.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1edokb3",
-    "headline": "3D-printed ceramic waveguide lasers could surpass the power of glass fiber lasers by 10 times",
-    "summary": "At the bottom of the ocean, optical fibers transmit telecommunications and internet data around the world. Waveguides make that feat possible by channeling and amplifying the light—and therefore the data within—over…",
-    "category": "planet",
-    "country": null,
-    "source": "Phys.org",
-    "url": "https://phys.org/news/2026-08-3d-ceramic-waveguide-lasers-surpass.html",
-    "published_at": "2026-08-19T22:40:01.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_6op8hh",
-    "headline": "A viral 'loose cannon' enzyme helps phages shut down bacterial defenses",
-    "summary": "As antimicrobial resistance grows around the world, novel therapies to counter it become increasingly important. Phages—viruses that infect bacteria—are an exciting avenue of research in this regard, providing a means…",
-    "category": "science",
-    "country": null,
-    "source": "Phys.org",
-    "url": "https://phys.org/news/2026-08-viral-loose-cannon-enzyme-phages.html",
-    "published_at": "2026-08-19T20:20:04.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1ou49sr",
-    "headline": "Interacting with AI can make people act more like robots",
-    "summary": "As AI continues to develop at a rapid pace, social robots powered by AI are becoming more commonplace in customer service settings such as retail, hospitality, tourism and health care. But as these robots become smarter…",
-    "category": "science",
-    "country": null,
-    "source": "Phys.org",
-    "url": "https://phys.org/news/2026-08-interacting-ai-people-robots.html",
-    "published_at": "2026-08-19T19:40:01.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1vka6m3",
-    "headline": "Novel insights into aerosol behavior could improve air-quality forecasting",
-    "summary": "New research from Purdue University demonstrates how organic aerosol molecules can influence one another's behavior in ways that existing atmospheric models do not fully capture.",
-    "category": "science",
-    "country": null,
-    "source": "Phys.org",
-    "url": "https://phys.org/news/2026-08-insights-aerosol-behavior-air-quality.html",
-    "published_at": "2026-08-19T18:20:02.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_7zxf9r",
-    "headline": "Genetic 'switches' could program 3D-printed bone tissue for blood vessel growth",
-    "summary": "An interdisciplinary team of engineers and chemists at Penn State has laid the groundwork for 3D printing spheroids—tiny clusters of living cells—capable of regenerating bone tissue in response to severe trauma or…",
-    "category": "science",
-    "country": null,
-    "source": "Phys.org",
-    "url": "https://phys.org/news/2026-08-genetic-3d-bone-tissue-blood.html",
-    "published_at": "2026-08-19T17:40:01.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1z0j940",
-    "headline": "Foldamer–protein pair unlocks precise building blocks for artificial molecular materials",
-    "summary": "Proteins form complex three-dimensional shapes and can join together to create larger structures. Researchers want to use these properties to make artificial materials. However, arranging proteins and synthetic…",
-    "category": "science",
-    "country": null,
-    "source": "Phys.org",
-    "url": "https://phys.org/news/2026-08-foldamerprotein-pair-precise-blocks-artificial.html",
-    "published_at": "2026-08-19T16:40:01.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_5913p3",
-    "headline": "Greenwashing firms are scrutinized less if they are in politicians' pockets, study finds",
-    "summary": "Companies with strong political connections are more likely to escape scrutiny over greenwashing, according to new research from Durham University Business School. Greenwashing occurs when organizations overstate or…",
-    "category": "science",
-    "country": null,
-    "source": "Phys.org",
-    "url": "https://phys.org/news/2026-08-greenwashing-firms-scrutinized-politicians-pockets.html",
-    "published_at": "2026-08-19T16:00:03.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1kl52rg",
-    "headline": "Thousands of Years Ago, Denisovans Might Have Been Huge, Especially Compared to Their Archaic Human Neighbors",
-    "summary": "New research offers rare insight into our extinct cousins who lived in Asia and who may have towered over petite \"Homo erectus\"",
-    "category": "science",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/thousands-of-years-ago-denisovans-might-have-been-huge-especially-compared-to-their-archaic-human-neighbors-180989327/",
-    "published_at": "2026-08-12T22:14:27.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1ocqleq",
-    "headline": "Why plugging in all those EVs could actually save the power grid",
-    "summary": "As utilities switch to renewables, you'll get paid to send battery power back into the system, making it stronger and cheaper for everyone.",
-    "category": "planet",
-    "country": null,
-    "source": "Grist",
-    "url": "https://grist.org/transportation/why-plugging-in-all-those-evs-could-actually-save-the-power-grid/",
-    "published_at": "2026-08-18T13:00:00.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_oy29cz",
-    "headline": "‘We like breaking the rules’: the radical farm that yields results",
-    "summary": "An Italian farm is using biomimicry and agroecological technology to ensure their crops can handle the heat",
-    "category": "planet",
-    "country": {
-      "code": "IT",
-      "name": "Italy",
-      "flag": "🇮🇹"
-    },
-    "source": "Positive News",
-    "url": "https://www.positive.news/environment/black-tomatoes-and-white-aubergines-the-future-of-farming-is-quantum/",
-    "published_at": "2026-08-17T07:00:50.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1bu8kf1",
-    "headline": "How birdwatching has become an unexpected hit with Gen Z",
-    "summary": "A new wave of young birders is helping to turn one of Britain’s oldest pastimes into one of its fastest-growing hobbies",
-    "category": "planet",
-    "country": {
-      "code": "GB",
-      "name": "United Kingdom",
-      "flag": "🇬🇧"
-    },
-    "source": "Positive News",
-    "url": "https://www.positive.news/environment/conservation/birdwatching-takes-off-among-gen-z/",
-    "published_at": "2026-08-10T07:00:34.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_syvnor",
-    "headline": "Company Aims for ‘Moonshot’ Replacement for Trees in Paper Products with Humble Desert Plant",
-    "summary": "From the Wall Street Journal comes the story of a goldilocks discovery: a potential replacement for wood fiber that goes into making tissues, toilet paper, and paper towels. It’s called hesperaloe, and like the namesake…",
-    "category": "science",
-    "country": {
-      "code": "US",
-      "name": "United States",
-      "flag": "🇺🇸"
-    },
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/company-aims-for-moonshot-replacement-for-trees-in-paper-products-with-humble-desert-plant/",
-    "published_at": "2026-08-17T15:30:15.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_keafx3",
-    "headline": "Garbage Workers in Italy Help Woman Find Her Million Jackpot",
-    "summary": "After winning a million euros, a woman mistakenly tossed the lucky lottery ticket into a trash bin. But the local sanitation company in southern Italy launched an hours-long search through an entire truck of trash…",
-    "category": "people",
-    "country": {
-      "code": "IT",
-      "name": "Italy",
-      "flag": "🇮🇹"
-    },
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/garbage-workers-in-italy-help-woman-find-her-million-jackpot/",
-    "published_at": "2026-08-17T11:00:27.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_cyqtgu",
-    "headline": "A Real Rockin’ Horse: Music Tames a Rescue Foal Who Learns to ‘Play’ Instruments for Album Debut",
-    "summary": "The video starts normal enough, but a surprise is waiting somewhere near the chorus. Mikayla Khramov is strumming guitar strings on Instagram and singing the lyrics to the famous Dolly Parton song 9-to-5. Then, a moment…",
-    "category": "culture",
-    "country": null,
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/a-real-rockin-horse-rescue-foal-learns-to-play-instruments-for-album-debut/",
-    "published_at": "2026-08-15T21:37:16.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_zla68p",
-    "headline": "Surf’s Up for Pups at World Dog Surfing Championship Where Rosie Leads the Pack (Video)",
-    "summary": "One of California’s most famous surfers has four legs and a tail. They call her Rippin’ Rosie. She’s a lovable 5-year-old Labrador Retriever with golden fur and almost 340,000 followers on Instagram. “Everyone knows…",
-    "category": "animals",
-    "country": {
-      "code": "US",
-      "name": "United States",
-      "flag": "🇺🇸"
-    },
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/surfs-up-for-pups-at-world-dog-surfing-championship-where-rosie-leads-the-pack-video/",
-    "published_at": "2026-08-13T23:01:05.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1n9vr5e",
-    "headline": "Duck Becomes Emotional Support Animal That Unexpectedly Heals a Golden Retriever (WATCH)",
-    "summary": "It was just what the duck-ter ordered… Tori and her husband, Justin Cannarelli, who own a garden center, volunteered to adopt Louie the Duck after he hatched at a Long Island elementary school. It was supposed to be…",
-    "category": "animals",
-    "country": null,
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/duck-becomes-emotional-support-animal-to-unexpectedly-heal-a-golden-retriever-watch/",
-    "published_at": "2026-08-12T17:50:14.000Z",
     "read_minutes": 2,
     "score": 2
   }
