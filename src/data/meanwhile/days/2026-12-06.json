@@ -1,0 +1,889 @@
+{
+  "day": "2026-12-06",
+  "generated_at": "2026-12-06T14:38:02.761Z",
+  "count": 47,
+  "fresh_count": 47,
+  "stories": [
+    {
+      "id": "s_1xharmc",
+      "headline": "Cincinnati Urban Orchards Are Producing Thousands of Pounds of Free Fruit for Residents",
+      "summary": "More than 40 small orchards have sprung up around Cincinnati over the past 9 years, producing 10,000 pounds of free fruit annually out of ordinary public spaces and vacant lots. Planted and maintained by volunteers with…",
+      "category": "tiny",
+      "country": null,
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/cincinnati-urban-orchards-are-producing-thousands-of-pounds-of-free-fruit-for-residents/",
+      "published_at": "2026-12-04T12:30:17.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/apple-orchard-unsplash.jpg",
+        "alt": null,
+        "w": 1333,
+        "h": 750
+      }
+    },
+    {
+      "id": "s_168fm5x",
+      "headline": "Massachusetts Golf Course Is Becoming a Wetland Wonderland with $2.8 Million for Rewilding",
+      "summary": "It used to be a diverse natural wetland before it became a golf course, but now the 105-acre Pine Grove property in Massachusetts is getting a third life as a naturally restored park. The property, located in…",
+      "category": "planet",
+      "country": null,
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/massachusetts-golf-course-is-becoming-a-wetland-wonderland-with-2-8-million-for-rewilding/",
+      "published_at": "2026-12-03T14:30:37.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-beaver-dam-on-the-old-Pine-Grove-Golf-Course-credit-City-of-Northampton-Office-of-Planning-and-Sustainability.jpg",
+        "alt": null,
+        "w": 1333,
+        "h": 750
+      }
+    },
+    {
+      "id": "s_ynb52y",
+      "headline": "Giving Tuesday: Employees Turn Volunteer Hours into Grants from Target for Local Charities",
+      "summary": "This Giving Tuesday, Target is recognizing 100 employees for their volunteer service and letting them direct a combined $1 million in grants to nonprofits of their choosing. This Year’s Grants Eleven of those team…",
+      "category": "people",
+      "country": null,
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
+      "published_at": "2026-12-01T16:31:07.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Target-employee-Kerry-Stroh-presenting-her-check-courtesy-of-Target.png",
+        "alt": null,
+        "w": 701,
+        "h": 394
+      }
+    },
+    {
+      "id": "s_1oluc14",
+      "headline": "America's Thanksgiving Parade in Detroit Is Celebrating 100 Years of Elaborate Floats, Papier-Mâché 'Big Heads' and a Distinguished Clown Corps",
+      "summary": "A new exhibition at the Detroit Historical Society looks back at 100 years of the city's Thanksgiving Day parade, which is tied with New York City for the country's second-oldest",
+      "category": "communities",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "flag": "🇺🇸"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/america-thanksgiving-parade-in-detroit-is-celebrating-100-years-of-elaborate-floats-papier-Mache-big-heads-and-a-distinguished-clown-corps-180989943/",
+      "published_at": "2026-11-25T18:50:16.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/Q4ku1R9YKlw_tUgphylARZIut_c=/fit-in/1600x0/filters:focal(640x512:641x513)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/cf/b5/cfb5adb7-44fa-4763-badd-10ffadf2ff21/1280px-2022_americas_thanksgiving_parade_-_big_head_corps_-_6c5a2766.jpg",
+        "alt": "The Big Head Corps in the 2022 America&amp;#39;s Thanksgiving Parade in downtown Detroit",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_ianm5c",
+      "headline": "Making Peace With a Himalayan ‘Ghost’",
+      "summary": "Last winter, Deachen Chuskit took her cows to graze in the upper Himalayan desert of Ladakh. The snow had covered the pasturelands nearby, forcing her and other villagers to take their livestock farther from their…",
+      "category": "animals",
+      "country": null,
+      "source": "Reasons to be Cheerful",
+      "url": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
+      "published_at": "2026-11-27T08:00:59.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/shutterstock_1294659418-scaled.jpg",
+        "alt": null,
+        "w": 1800,
+        "h": 1200
+      }
+    },
+    {
+      "id": "s_1g7gs5",
+      "headline": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple…",
+      "category": "science",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+      "published_at": "2026-12-05T17:50:11.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/knee-joint-pain-woman.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_otrg7c",
+      "headline": "The Remains of 39 Indigenous Naga Ancestors Were Once on Display in an Oxford Museum. After 80 Years, They've Returned to India to Be Laid to Rest",
+      "summary": "The remains were collected by British colonial administrators and anthropologists during the first half of the 20th century. After six years of negotiations, the Pitt Rivers Museum repatriated them to members of the…",
+      "category": "culture",
+      "country": {
+        "code": "IN",
+        "name": "India",
+        "flag": "🇮🇳"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/the-remains-of-39-indigenous-naga-ancestors-were-once-on-display-in-an-oxford-museum-after-80-years-they-have-returned-to-india-to-be-laid-to-rest-180989979/",
+      "published_at": "2026-12-03T21:01:54.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/Sv71vl1G3Pg3iSQ8qCd8739TIMU=/fit-in/1600x0/filters:focal(512x344:513x345)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/72/1f/721f5653-133a-40fd-9a00-0b9127ab9897/gettyimages-2303889246.jpg",
+        "alt": "Members of a Naga delegation in the Pitt Rivers museum following a ceremony on November 9 to mark the return of the remains of 39 Naga people",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_7mm2hj",
+      "headline": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+      "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest…",
+      "category": "achievement",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+      "published_at": "2026-11-29T04:15:58.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/early-earth-plate-tectonics.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_1vip0n6",
+      "headline": "Quick-Thinking Teen Rallies Family to Push 5,000-Pound SUV off Their Neighbor’s Chest (WATCH)",
+      "summary": "With the weight of a Chevy Tahoe pinned on his chest, Jake Williams knew there was no point in trying to scream for help—he couldn’t breathe for starters. The Ohioan was working on the SUV at his home in Montgomery Co…",
+      "category": "tiny",
+      "country": null,
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/quick-thinking-teen-rallies-family-to-push-5000-pound-suv-off-their-neighbors-chest-watch/",
+      "published_at": "2026-12-04T14:00:48.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-supplied-to-WHIO.jpg",
+        "alt": null,
+        "w": 1400,
+        "h": 605
+      }
+    },
+    {
+      "id": "s_wbhenb",
+      "headline": "Lake Chad More Than Doubles in Size Over 25 Years, Upending Reputation as Symbol of the Climate Crisis",
+      "summary": "Since the new millennium, the water volume in a vital North African lake has more than doubled, opening up irrigation potential for over 60 million acres of farmable land, home some 30 million people. For decades…",
+      "category": "planet",
+      "country": null,
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/lake-chad-more-than-doubles-in-size-over-25-years-upending-reputation-as-symbol-of-the-climate-crisis/",
+      "published_at": "2026-12-02T14:00:22.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lake-Chad-in-2018-NASA-public-domain.jpg",
+        "alt": null,
+        "w": 1296,
+        "h": 750
+      }
+    },
+    {
+      "id": "s_1dvx4z7",
+      "headline": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+      "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the…",
+      "category": "people",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "published_at": "2026-11-29T13:37:04.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/paleolithic-flint-tools.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_13rbmsk",
+      "headline": "London Cabbies Volunteer to Take Sick Children on Tour of the City’s Christmas Lights",
+      "summary": "For just a few hours, 28 London black cabs were transformed into festive sleighs as the drivers took sick children around the city to see its famous Christmas lights. Taxi drivers volunteered their time in mid-November…",
+      "category": "communities",
+      "country": {
+        "code": "GB",
+        "name": "United Kingdom",
+        "flag": "🇬🇧"
+      },
+      "source": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+      "published_at": "2026-11-30T16:30:27.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/London-christmas-display-black-cab-unsplash.jpg",
+        "alt": null,
+        "w": 1125,
+        "h": 750
+      }
+    },
+    {
+      "id": "s_11zajew",
+      "headline": "Solar above, fish below: Double-decker farms could rival US power use",
+      "summary": "Floating solar panels over the world’s fish and shrimp ponds could generate 4,100 terawatt-hours of electricity, avoiding up to 2.5 billion tons of emissions.",
+      "category": "animals",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "flag": "🇺🇸"
+      },
+      "source": "Anthropocene",
+      "url": "https://www.anthropocenemagazine.org/2026/11/solar-above-fish-below-double-decker-farms-could-rival-us-power-use/?utm_source=rss&utm_medium=rss&utm_campaign=solar-above-fish-below-double-decker-farms-could-rival-us-power-use",
+      "published_at": "2026-11-06T13:00:43.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.anthropocenemagazine.org/wp-content/uploads/2026/11/aquavoltaics.jpg",
+        "alt": "Solar above, fish below: Double-decker farms could rival US power use",
+        "w": 795,
+        "h": 525
+      }
+    },
+    {
+      "id": "s_1om0gs0",
+      "headline": "Australia has an invasive fire ant problem. Here’s what to know about the risks and challenges",
+      "summary": "SYDNEY – Australia has been gripped by the discovery of a red imported fire ant nest found in Auburn, a suburb of Australia’s biggest city. On Nov. 21, a member of the public reported the nest. Two days later…",
+      "category": "science",
+      "country": {
+        "code": "AU",
+        "name": "Australia",
+        "flag": "🇦🇺"
+      },
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/australia-has-an-invasive-fire-ant-problem-heres-what-to-know-about-the-risks-and-challenges/",
+      "published_at": "2026-12-03T08:17:22.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03054540/red-imported-fire-ants-Solenopsis-invicta-1200x800.jpg",
+        "alt": null,
+        "w": 1200,
+        "h": 800
+      }
+    },
+    {
+      "id": "s_1qziiud",
+      "headline": "Shuttered for Nearly 20 Years, the Old Acropolis Museum in Athens Just Reopened With Antiquities and Contemporary Art in Time-Transcending Conversation",
+      "summary": "The first museum built in modern Greece is open to the public once again in its humble stone structure by the Parthenon. Greece's culture minister calls it \"a space for dialogue between the past and the present\"",
+      "category": "culture",
+      "country": {
+        "code": "GR",
+        "name": "Greece",
+        "flag": "🇬🇷"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/shuttered-for-nearly-20-years-the-old-acropolis-museum-in-athens-just-reopened-with-antiquities-and-contemporary-art-in-time-transcending-conversation-180989952/",
+      "published_at": "2026-11-30T19:07:41.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/bFTvzAj2moPX84Y4V-HC_4d6vmA=/fit-in/1600x0/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ca/93/ca936f43-1ec1-4600-9a55-1348c38640bf/gettyimages-2306017659.jpg",
+        "alt": "The Old Acropolis Museum in Athens reopened to the public last week after being closed for nearly 20 years.",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_dugg65",
+      "headline": "Record-length nanopores hold molecules longer for improved detection",
+      "summary": "Oxford University chemists have built record-length protein nanopores that retain molecules for longer, which makes single-molecule sensing more precise.",
+      "category": "achievement",
+      "country": null,
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-length-nanopores-molecules-longer.html",
+      "published_at": "2026-12-04T21:00:04.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://scx2.b-cdn.net/gfx/news/hires/2026/record-length-nanopore.jpg",
+        "alt": null,
+        "w": 2880,
+        "h": 894
+      }
+    },
+    {
+      "id": "s_hydw9q",
+      "headline": "A $40 HIV prevention shot is now arriving in countries across Africa",
+      "summary": "TEAM A twice-yearly HIV prevention shot that costs about $28,000 a year in the U.S. is now arriving in Africa for roughly $40. The first global shipment of generic lenacapavir landed in Zambia on Wednesday, the Global…",
+      "category": "tiny",
+      "country": {
+        "code": "UG",
+        "name": "Uganda",
+        "flag": "🇺🇬"
+      },
+      "source": "The Optimist Daily",
+      "url": "https://www.optimistdaily.com/2026/12/a-40-hiv-prevention-shot-is-now-arriving-in-countries-across-africa/",
+      "published_at": "2026-12-02T00:00:05.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.optimistdaily.com/wp-content/uploads/vaccine-bottles-Depositphotos_2162303_S.jpg",
+        "alt": null,
+        "w": 1000,
+        "h": 665
+      }
+    },
+    {
+      "id": "s_1w1n0b6",
+      "headline": "Five Fixes for Fresh Water Access",
+      "summary": "Wool that desalinates saltwater, paint that harvests dew, sponges that pull water from air: five fixes for the 2.1 billion people without safe water.",
+      "category": "planet",
+      "country": null,
+      "source": "Anthropocene",
+      "url": "https://www.anthropocenemagazine.org/2026/11/five-fixes-for-fresh-water-access/?utm_source=rss&utm_medium=rss&utm_campaign=five-fixes-for-fresh-water-access",
+      "published_at": "2026-11-14T00:04:04.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.anthropocenemagazine.org/wp-content/uploads/2024/10/dripping-water2-1.gif",
+        "alt": "The air contains 6x more water than all the world&#039;s rivers. Here’s how to harvest it.",
+        "w": 795,
+        "h": 525
+      }
+    },
+    {
+      "id": "s_13mymiv",
+      "headline": "The City That Kicked Out Cars Before It Was Cool",
+      "summary": "As a taxi driver, Juan Barbosa should in theory be one of the strongest opponents of a crackdown on cars. But, puffing on a cigarette beside his vehicle on a sultry August afternoon, the inhabitant of Pontevedra, Spain…",
+      "category": "communities",
+      "country": {
+        "code": "ES",
+        "name": "Spain",
+        "flag": "🇪🇸"
+      },
+      "source": "Reasons to be Cheerful",
+      "url": "https://reasonstobecheerful.world/pontevedra-car-free-city/",
+      "published_at": "2026-11-23T08:00:33.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/shutterstock_2220850897-scaled.jpg",
+        "alt": null,
+        "w": 1800,
+        "h": 1200
+      }
+    },
+    {
+      "id": "s_fcftbi",
+      "headline": "Africa’s rarest birds just hatched in UK zoo",
+      "summary": "Five secretary bird chicks just hatched at the UK’s @chesterzoo for the very first time. This highly endangered species is one of Africa’s rarest birds… and this landmark breeding breakthrough is great news for the…",
+      "category": "animals",
+      "country": {
+        "code": "GB",
+        "name": "United Kingdom",
+        "flag": "🇬🇧"
+      },
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/africas-rarest-birds-just-hatched-in-uk-zoo/",
+      "published_at": "2026-12-04T16:02:29.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04160150/Mongabay_Thumbnail_RareChick_Featured.jpg",
+        "alt": null,
+        "w": 338,
+        "h": 600
+      }
+    },
+    {
+      "id": "s_1iny7bo",
+      "headline": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+      "summary": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive…",
+      "category": "science",
+      "country": {
+        "code": "CN",
+        "name": "China",
+        "flag": "🇨🇳"
+      },
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+      "published_at": "2026-12-06T06:39:56.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/nodeless-superconducting-gap-and-electron-boson-coupling.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_1dsem30",
+      "headline": "This Ancient City Was Once the Sculpture Capital of the Roman Empire. Archaeologists Excavating Its Ruins Just Discovered a Life-Size Statue of a Mysterious Woman",
+      "summary": "A dig in southwestern Turkey unearthed a marble sculpture that may depict a prominent aristocrat who lived in Perge during the second century C.E.",
+      "category": "culture",
+      "country": {
+        "code": "TR",
+        "name": "Türkiye",
+        "flag": "🇹🇷"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/this-ancient-city-was-once-the-sculpture-capital-of-the-roman-empire-archaeologists-excavating-its-ruins-just-discovered-a-life-size-statue-of-a-mysterious-woman-180989989/",
+      "published_at": "2026-12-04T20:13:36.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/QHHopGyF7QQAUh0z4lTzWpdpVmU=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e6/52/e6528cea-b762-4c17-9df7-eaa20cf38b16/sculpture-of-woman.jpg",
+        "alt": "The statue stands 5 feet, 8 inches tall. Most of the woman&amp;#39;s nose is missing, but the rest of her face is largely intact.",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_15mhbr7",
+      "headline": "Human-Caused Climate Change Made This Year's Record-Breaking 'Super' El Niño Six Times More Likely, Computer Simulations Suggest",
+      "summary": "The naturally occurring climate swing is extremely strong this season, and our warming world might be partially to blame, according to a new study. But computer models of the climate do not perfectly capture what…",
+      "category": "planet",
+      "country": null,
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/human-caused-climate-change-made-this-years-record-breaking-super-el-nino-six-times-more-likely-computer-simulations-suggest-180989962/",
+      "published_at": "2026-12-02T15:00:00.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/LuZ39TX8p0rk4cafYFrcwGaDIuc=/fit-in/1600x0/filters:focal(4000x3010:4001x3011)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/d4/78/d47833a9-fe1e-48fd-b379-4cdcb67cc57e/md-hasanuzzaman-himel-mz278sna2ek-unsplash.jpg",
+        "alt": "The current El Ni&amp;ntilde;o event probably helped fuel drought conditions in certain corners of the globe.",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_1c0fm4z",
+      "headline": "International Cheetah Day spotlights cheetahs’ fight for survival across Africa and Asia",
+      "summary": "December 4 is International Cheetah Day, which aims to raise awareness of Earth’s fastest land animal. Mongabay reported on the conservation challenges that cheetahs face across their remaining range in Africa and Asia…",
+      "category": "animals",
+      "country": {
+        "code": "ZA",
+        "name": "South Africa",
+        "flag": "🇿🇦"
+      },
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/international-cheetah-day-spotlights-cheetahs-fight-for-survival-across-africa-and-asia/",
+      "published_at": "2026-12-04T05:04:24.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/04/08102947/Kooshki_the_Cheetah_in_Miandasht_Wildlife_Refuge_27.tiff-enhance-4x.jpg",
+        "alt": null,
+        "w": 1536,
+        "h": 1024
+      }
+    },
+    {
+      "id": "s_1bemic0",
+      "headline": "Tiny chest plates identify a whip spider family's first known fossils",
+      "summary": "The grasping arms of two whip spiders preserved in Brazilian limestone bristle with spines. Living members of their family have spines that form a pincer near the tip of each arm, an arrangement not seen in either…",
+      "category": "science",
+      "country": {
+        "code": "BR",
+        "name": "Brazil",
+        "flag": "🇧🇷"
+      },
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html",
+      "published_at": "2026-12-06T12:00:01.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://scx2.b-cdn.net/gfx/news/hires/2026/tiny-chest-plates-iden.jpg",
+        "alt": null,
+        "w": 2128,
+        "h": 1994
+      }
+    },
+    {
+      "id": "s_12b0gm9",
+      "headline": "A Ten-Foot-Tall 'Vampire' Camel With Fang-Like Teeth Roamed North America 9 Million to 12 Million Years Ago, Fossil Analysis Suggests",
+      "summary": "Researchers unearthed the fossils decades ago in Texas, Oklahoma and Nebraska. Only males seem to have had the giant, curved canines, so the animals probably used them to fight off predators and compete for mates",
+      "category": "culture",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "flag": "🇺🇸"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/researchers-discover-a-prehistoric-vampire-camel-species-in-an-old-museum-collection-180989970/",
+      "published_at": "2026-12-02T20:26:09.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/iH11epVzTOSQvD1lAHSINvcmaug=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/92/9a/929ad920-96da-4012-a49a-d84e04b3eea5/smithsonian_feature_images_34.png",
+        "alt": "Despite its intimidating appearance, Vampyrocamelus&amp;nbsp;welshi&amp;nbsp;probably was a herbivore.",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_1cpdun6",
+      "headline": "Tiny Pacific seabird bounces back 300-fold on vital breeding island after nearly half a century",
+      "summary": "Seabirds often conjure images of large birds like seagulls, penguins and albatross with their record wingspans. But not all seabirds are big. Meet the Peruvian diving petrel (Pelecanoides garnotii): Though smaller than…",
+      "category": "animals",
+      "country": {
+        "code": "PE",
+        "name": "Peru",
+        "flag": "🇵🇪"
+      },
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/tiny-pacific-seabird-bounces-back-300-fold-on-vital-breeding-island-after-nearly-half-a-century/",
+      "published_at": "2026-12-03T09:53:11.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02154558/Island-Conservation-Peruvian-Diving-Petrel-Choros-Chile-Credit-Ecologia-y-Diversidad-de-Aves-Marinas-2.jpg",
+        "alt": null,
+        "w": 1111,
+        "h": 833
+      }
+    },
+    {
+      "id": "s_8r5dl3",
+      "headline": "Wild chimpanzee study suggests adolescence may have evolved to help primates learn social skills",
+      "summary": "Adolescent chimpanzees, especially females, pay close attention to how others in their community groom one another, according to a new study led by researchers at The University of Texas at Austin. The findings suggest…",
+      "category": "science",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "flag": "🇺🇸"
+      },
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-wild-chimpanzee-adolescence-evolved-primates.html",
+      "published_at": "2026-12-04T22:40:04.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://scx2.b-cdn.net/gfx/news/hires/2026/a-group-of-chimpanzees.jpg",
+        "alt": null,
+        "w": 2560,
+        "h": 1455
+      }
+    },
+    {
+      "id": "s_k13u4s",
+      "headline": "Meet Earth's New 'Mini-Moon' 2026 QQ8, a Six-Foot-Wide Asteroid That's Temporarily Circling Our Planet",
+      "summary": "An astronomer first spotted the object in August, but scientists needed several weeks to determine whether it was natural or human-made. Earth's gravity captured 2026 QQ8 in April, and the space rock will leave us in…",
+      "category": "culture",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "flag": "🇺🇸"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/meet-earths-new-mini-moon-2026-qq8-a-six-foot-wide-asteroid-thats-temporarily-circling-our-planet-180989938/",
+      "published_at": "2026-11-25T14:00:00.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/FT_bXl8P-OuUHMK2B2t7zrt39bE=/fit-in/1600x0/filters:focal(513x342:514x343)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a7/d5/a7d5befd-b0a5-4ccd-ad1b-207e488de380/asteroid.jpg",
+        "alt": "An artist&amp;#39;s concept of asteroids near Earth",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_1tguqtl",
+      "headline": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+      "summary": "Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave. Measuring just two centimeters long, the figurines capture remarkably lifelike features and…",
+      "category": "animals",
+      "country": {
+        "code": "DE",
+        "name": "Germany",
+        "flag": "🇩🇪"
+      },
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+      "published_at": "2026-12-05T05:21:30.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/hohle-fels-bird-figurines.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_wi637w",
+      "headline": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+      "summary": "Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while…",
+      "category": "science",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+      "published_at": "2026-12-05T16:49:51.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/ann-francis-treasure-hoard-brass-lock.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_1c2vg2t",
+      "headline": "Located in a Massive Old Meat Market, the Newly Reopened London Museum Tells the City's Story 'in All Its Grit and Glitter'",
+      "summary": "At the world's largest city museum, seven million objects—from Roman mosaics to gargantuan sewage clogs and glittering jewels—tell thousands of years of London's history, ranging from the grotesque to the gorgeous",
+      "category": "culture",
+      "country": {
+        "code": "GB",
+        "name": "United Kingdom",
+        "flag": "🇬🇧"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/located-in-a-massive-old-meat-market-the-newly-reopened-london-museum-tells-the-citys-story-in-all-its-grit-and-glitter-180989961/",
+      "published_at": "2026-12-01T18:57:27.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/yI6DT-5r_lJhWVMUsW6sTcx-02c=/fit-in/1600x0/filters:focal(5536x2689:5537x2690)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/6d/61/6d612c4f-f71b-448b-aea5-cda3c9932146/hero_london_museum_smithfield_huftoncrow_19.jpg",
+        "alt": "The London Museum opened to the public last week in the newly renovated Smithfield Market.",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_1oclhja",
+      "headline": "How dogs process human speech: consonants first, just like us",
+      "summary": "People talk to dogs constantly. We narrate walks, ask questions we don’t expect answers to and repeat the same few phrases dozens of times a day. Most of us assume the dog catches a familiar word here and there along…",
+      "category": "animals",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "flag": "🇺🇸"
+      },
+      "source": "The Optimist Daily",
+      "url": "https://www.optimistdaily.com/2026/12/how-dogs-process-human-speech-consonants-first-just-like-us/",
+      "published_at": "2026-12-04T00:00:14.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.optimistdaily.com/wp-content/uploads/happy-young-man-hat-hugging-Depositphotos_655083412_S.jpg",
+        "alt": null,
+        "w": 1000,
+        "h": 667
+      }
+    },
+    {
+      "id": "s_1dngi09",
+      "headline": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this…",
+      "category": "science",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+      "published_at": "2026-12-04T07:36:17.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/osteoporosis-stages-hip-bone-strength.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_1vwe7md",
+      "headline": "These Five Objects Help Explain How a Medici Duke Turned Renaissance Art Into the Ultimate Political Power Play",
+      "summary": "Drawn entirely from the holdings of the Wallace Collection in London, a new five-object exhibition traces how Cosimo I de' Medici transformed himself from an unlikely teenage Duke of Florence into the first Grand Duke…",
+      "category": "culture",
+      "country": {
+        "code": "GB",
+        "name": "United Kingdom",
+        "flag": "🇬🇧"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/these-five-objects-help-explain-how-a-medici-duke-turned-renaissance-art-into-the-ultimate-political-power-play-180989957/",
+      "published_at": "2026-12-01T13:10:00.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://th-thumbnailer.cdn-si-edu.com/ux_dh1DCDx8dAADLbKubTTPiBGs=/fit-in/1600x0/filters:focal(931x647:932x648)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/88/85/88855629-1430-4df9-8aab-41c9774e4927/workshop_of_flaminio_fontana_wine_cooler_1574__wallace_collection.jpg",
+        "alt": "A 1574 earthenware wine cooler from the workshop of Flaminio Fontana, showing a dramatic painted naval battle surrounded by fantastical creatures and classical motifs",
+        "w": null,
+        "h": null
+      }
+    },
+    {
+      "id": "s_waz7w6",
+      "headline": "410 rope bridges for sloths are reconnecting Costa Rica’s canopy",
+      "summary": "Cameras watching a sample of the roughly 410 rope bridges for sloths on Costa Rica’s Caribbean coast have recorded more than 22,000 wildlife crossings, according to the Sloth Conservation Foundation, which installed…",
+      "category": "animals",
+      "country": {
+        "code": "CR",
+        "name": "Costa Rica",
+        "flag": "🇨🇷"
+      },
+      "source": "The Optimist Daily",
+      "url": "https://www.optimistdaily.com/2026/12/410-rope-bridges-for-sloths-are-reconnecting-costa-ricas-canopy/",
+      "published_at": "2026-12-03T00:00:14.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.optimistdaily.com/wp-content/uploads/three-toed-sloth-looking-Depositphotos_26637723_S.jpg",
+        "alt": null,
+        "w": 1000,
+        "h": 667
+      }
+    },
+    {
+      "id": "s_1i1ctbo",
+      "headline": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+      "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a…",
+      "category": "science",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+      "published_at": "2026-12-04T16:48:15.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/brain-waves-neural-activity-signals.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_1fhw2sm",
+      "headline": "While Exploring a 500-Year-Old Shipwreck Off the Coast of Sweden, Underwater Archaeologists Discovered Medieval Chain Mail That May Have Belonged to German Mercenaries",
+      "summary": "\"Gribshunden\" was the \"floating castle\" of King Hans of Denmark and Norway. It exploded and sank in 1495, but the Baltic Sea's low salinity has kept contents remarkably well preserved",
+      "category": "culture",
+      "country": {
+        "code": "DE",
+        "name": "Germany",
+        "flag": "🇩🇪"
+      },
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/while-exploring-a-500-year-old-shipwreck-off-the-coast-of-sweden-underwater-archaeologists-discovered-medieval-chain-mail-that-may-have-belonged-to-german-mercenaries-180989944/",
+      "published_at": "2026-11-25T20:44:21.000Z",
+      "read_minutes": 2,
+      "image": null
+    },
+    {
+      "id": "s_13mbn2a",
+      "headline": "The World's Largest Wildlife Bridge Opens Near Los Angeles. It Should Help Pumas Bounce Back From the Brink of Local Extinction",
+      "summary": "The Wallis Annenberg Wildlife Crossing is a nearly 13-acre bridge that will help animals travel across a deadly eight-lane stretch of Highway 101 around 33 miles from downtown L.A.",
+      "category": "animals",
+      "country": null,
+      "source": "Smithsonian",
+      "url": "https://www.smithsonianmag.com/smart-news/the-worlds-largest-wildlife-bridge-opens-near-los-angeles-it-should-help-pumas-bounce-back-from-the-brink-of-local-extinction-180989982/",
+      "published_at": "2026-12-04T18:58:41.000Z",
+      "read_minutes": 2,
+      "image": null
+    },
+    {
+      "id": "s_9q4lkj",
+      "headline": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+      "summary": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people…",
+      "category": "science",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
+      "published_at": "2026-12-03T14:58:39.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/human-brain-intelligence-genetics.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_9pf6ia",
+      "headline": "Galileo may have built a remarkable telescope that history forgot",
+      "summary": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the…",
+      "category": "culture",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
+      "published_at": "2026-12-03T01:50:52.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/observationes-diversarum-artium-and-galileo-statue.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_pp67o4",
+      "headline": "What to feed birds in winter to keep your feeder busy until spring",
+      "summary": "There’s something about a frosty morning that makes you want to look after the small creatures outside your window. The grass is stiff and white, your breath hangs in the air when you step out with the recycling, and…",
+      "category": "animals",
+      "country": null,
+      "source": "The Optimist Daily",
+      "url": "https://www.optimistdaily.com/2026/12/what-to-feed-birds-in-winter-to-keep-your-feeder-busy-until-spring/",
+      "published_at": "2026-12-02T00:00:50.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.optimistdaily.com/wp-content/uploads/the-european-robin-erithacus-rubecula-Depositphotos_34676653_XL-scaled.jpg",
+        "alt": null,
+        "w": 2048,
+        "h": 1573
+      }
+    },
+    {
+      "id": "s_9hotfa",
+      "headline": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+      "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns…",
+      "category": "science",
+      "country": null,
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "published_at": "2026-12-02T11:57:59.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.sciencedaily.com/images/1920/brain-computer-interface-neural-headset-computer-controller.webp",
+        "alt": null,
+        "w": 1920,
+        "h": 1080
+      }
+    },
+    {
+      "id": "s_12028n1",
+      "headline": "Debunking 3 winter animal myths about bears, birds and squirrels",
+      "summary": "Every winter, the same small stories come back out with the scarves and the snow shovels. Bears curl up in October and sleep until spring. Birds flee south because they hate the cold. Squirrels bury thousands of nuts…",
+      "category": "animals",
+      "country": null,
+      "source": "The Optimist Daily",
+      "url": "https://www.optimistdaily.com/2026/12/debunking-3-winter-animal-myths-about-bears-birds-and-squirrels/",
+      "published_at": "2026-12-01T00:00:28.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://www.optimistdaily.com/wp-content/uploads/selective-focus-cute-squirrel-sitting-Depositphotos_178556948_S.jpg",
+        "alt": null,
+        "w": 1000,
+        "h": 667
+      }
+    },
+    {
+      "id": "s_woh0du",
+      "headline": "Microbial community successfully engineered to convert biomass into platform chemicals",
+      "summary": "Converting tough plant matter can require harsh chemical treatments and expensive added enzymes in order to access the energy stored within its cell walls. However, anaerobic fungi—like the kind in the guts of some…",
+      "category": "science",
+      "country": null,
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
+      "published_at": "2026-12-05T13:00:01.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://scx2.b-cdn.net/gfx/news/2026/microbial-community-su.jpg",
+        "alt": null,
+        "w": 1280,
+        "h": 720
+      }
+    },
+    {
+      "id": "s_1wdo8as",
+      "headline": "Human gut microbiomes may be simpler than we thought",
+      "summary": "Perhaps you've considered the microbiome of an animal's gut a hopelessly complicated thing. This is understandable; many scientists have thought the same. But with mathematical modeling, Yale's Purushottam Dixit and his…",
+      "category": "animals",
+      "country": null,
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-human-gut-microbiomes-simpler-thought.html",
+      "published_at": "2026-12-04T20:20:02.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://scx2.b-cdn.net/gfx/news/hires/2026/your-gut-not-so-compli.jpg",
+        "alt": null,
+        "w": 1600,
+        "h": 1089
+      }
+    },
+    {
+      "id": "s_hg8kxs",
+      "headline": "Nanocrystal vibrations help turn near-infrared light into visible light at record efficiency",
+      "summary": "A research team led by Professor Lu Haipeng, associate professor of the Department of Chemistry at The Hong Kong University of Science and Technology (HKUST), has developed a lead-free system that uses vibrations within…",
+      "category": "science",
+      "country": null,
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html",
+      "published_at": "2026-12-04T20:40:04.000Z",
+      "read_minutes": 2,
+      "image": {
+        "src": "https://scx2.b-cdn.net/gfx/news/hires/2026/researchers-harness-ma.jpg",
+        "alt": null,
+        "w": 2880,
+        "h": 1467
+      }
+    }
+  ]
+}
