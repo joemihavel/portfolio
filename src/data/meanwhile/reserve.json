@@ -588,30 +588,6 @@
     "score": 5
   },
   {
-    "id": "s_8wi9js",
-    "headline": "Lab-grown human embryo models have a surprising problem",
-    "summary": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
-    "published_at": "2026-12-03T08:18:01.000Z",
-    "read_minutes": 2,
-    "score": 4
-  },
-  {
-    "id": "s_15kyets",
-    "headline": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-    "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-    "published_at": "2026-11-28T13:44:12.000Z",
-    "read_minutes": 2,
-    "score": 4
-  },
-  {
     "id": "s_19lgpfl",
     "headline": "First Human Trial to Slash Bad Cholesterol by 50% With One Injection of CRISPR Gene-Editing Therapy",
     "summary": "A one-time infusion of CRISPR gene editing therapy slashed dangerous cholesterol by 52%, with the patients still experiencing the benefit 12 months after initial treatment, and without side effects. The Cleveland Clinic…",
@@ -620,18 +596,6 @@
     "source": "Good News Network",
     "url": "https://www.goodnewsnetwork.org/first-human-trial-to-slash-bad-cholesterol-by-50pt-with-one-crispr-injection/",
     "published_at": "2026-11-21T14:24:30.000Z",
-    "read_minutes": 2,
-    "score": 4
-  },
-  {
-    "id": "s_16ruh0o",
-    "headline": "Community Steps Up to Replace Teen Business Owner’s Stolen Landscaping Equipment",
-    "summary": "When a Kansas business owner suffered the theft of some $20,000 in landscaping machinery, his community raised money to replace all of it. Sonny Gallardo started a landscape company when he was just in 6th grade. The…",
-    "category": "communities",
-    "country": null,
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/community-steps-up-to-replace-teen-business-owners-stolen-landscaping-equipment/",
-    "published_at": "2026-11-20T16:00:53.000Z",
     "read_minutes": 2,
     "score": 4
   },
@@ -656,6 +620,42 @@
     "source": "Good News Network",
     "url": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus/",
     "published_at": "2026-11-18T19:30:50.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_8wi9js",
+    "headline": "Lab-grown human embryo models have a surprising problem",
+    "summary": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
+    "published_at": "2026-12-03T08:18:01.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_15kyets",
+    "headline": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+    "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+    "published_at": "2026-11-28T13:44:12.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_16ruh0o",
+    "headline": "Community Steps Up to Replace Teen Business Owner’s Stolen Landscaping Equipment",
+    "summary": "When a Kansas business owner suffered the theft of some $20,000 in landscaping machinery, his community raised money to replace all of it. Sonny Gallardo started a landscape company when he was just in 6th grade. The…",
+    "category": "communities",
+    "country": null,
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/community-steps-up-to-replace-teen-business-owners-stolen-landscaping-equipment/",
+    "published_at": "2026-11-20T16:00:53.000Z",
     "read_minutes": 2,
     "score": 4
   },
@@ -3044,14 +3044,14 @@
     "score": 4
   },
   {
-    "id": "s_dyc38",
-    "headline": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-    "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four…",
+    "id": "s_k5y6od",
+    "headline": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+    "summary": "Uranus and Neptune may look like planetary twins, but their hidden chemistry suggests they have remarkably different origins. Using atmospheric observations and sophisticated computer models, an international team of…",
     "category": "science",
     "country": null,
     "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-    "published_at": "2026-12-05T21:29:51.000Z",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+    "published_at": "2026-12-07T09:28:44.000Z",
     "read_minutes": 2,
     "score": 3
   },
@@ -3064,6 +3064,18 @@
     "source": "ScienceDaily",
     "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
     "published_at": "2026-12-02T03:25:23.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_dyc38",
+    "headline": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+    "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+    "published_at": "2026-12-05T21:29:51.000Z",
     "read_minutes": 2,
     "score": 3
   },
@@ -5048,18 +5060,6 @@
     "source": "Anthropocene",
     "url": "https://www.anthropocenemagazine.org/2026/07/battery-like-device-sucks-carbon-dioxide-out-of-air/?utm_source=rss&utm_medium=rss&utm_campaign=battery-like-device-sucks-carbon-dioxide-out-of-air",
     "published_at": "2026-07-23T12:00:03.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1byrj6b",
-    "headline": "The surprising upside of asking people to use less energy",
-    "summary": "New research complicates the long-held belief that climate policy is a trade-off between cost and carbon, adding a third factor: it might make daily life better, too.",
-    "category": "planet",
-    "country": null,
-    "source": "Anthropocene",
-    "url": "https://www.anthropocenemagazine.org/2026/07/the-surprising-upside-of-asking-people-to-use-less-energy/?utm_source=rss&utm_medium=rss&utm_campaign=climate-action-needs-to-go-beyond-cost-vs-carbon-saved-to-address-quality-of-life-a-new-study-suggests",
-    "published_at": "2026-07-14T13:00:48.000Z",
     "read_minutes": 2,
     "score": 2
   }
