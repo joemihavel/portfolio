@@ -3068,42 +3068,14 @@
     "score": 4
   },
   {
-    "id": "s_10jfzfq",
-    "headline": "World’s largest wildlife crossing opens over LA freeway",
-    "summary": "The world’s largest wildlife crossing is officially open, and animals were using it before the ribbon was cut. The Wallis Annenberg Wildlife Crossing now spans 10 lanes of Highway 101 north of Los Angeles, reconnecting…",
-    "category": "animals",
+    "id": "s_ih5u48",
+    "headline": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+    "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain…",
+    "category": "science",
     "country": null,
-    "source": "The Optimist Daily",
-    "url": "https://www.optimistdaily.com/2026/12/worlds-largest-wildlife-crossing-opens-over-la-freeway/",
-    "published_at": "2026-12-07T00:00:11.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_1oclhja",
-    "headline": "How dogs process human speech: consonants first, just like us",
-    "summary": "People talk to dogs constantly. We narrate walks, ask questions we don’t expect answers to and repeat the same few phrases dozens of times a day. Most of us assume the dog catches a familiar word here and there along…",
-    "category": "animals",
-    "country": {
-      "code": "US",
-      "name": "United States",
-      "flag": "🇺🇸"
-    },
-    "source": "The Optimist Daily",
-    "url": "https://www.optimistdaily.com/2026/12/how-dogs-process-human-speech-consonants-first-just-like-us/",
-    "published_at": "2026-12-04T00:00:14.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_pp67o4",
-    "headline": "What to feed birds in winter to keep your feeder busy until spring",
-    "summary": "There’s something about a frosty morning that makes you want to look after the small creatures outside your window. The grass is stiff and white, your breath hangs in the air when you step out with the recycling, and…",
-    "category": "animals",
-    "country": null,
-    "source": "The Optimist Daily",
-    "url": "https://www.optimistdaily.com/2026/12/what-to-feed-birds-in-winter-to-keep-your-feeder-busy-until-spring/",
-    "published_at": "2026-12-02T00:00:50.000Z",
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+    "published_at": "2026-12-09T02:50:20.000Z",
     "read_minutes": 2,
     "score": 3
   },
@@ -3164,6 +3136,46 @@
     "source": "ScienceDaily",
     "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
     "published_at": "2026-12-02T03:25:23.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_10jfzfq",
+    "headline": "World’s largest wildlife crossing opens over LA freeway",
+    "summary": "The world’s largest wildlife crossing is officially open, and animals were using it before the ribbon was cut. The Wallis Annenberg Wildlife Crossing now spans 10 lanes of Highway 101 north of Los Angeles, reconnecting…",
+    "category": "animals",
+    "country": null,
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/worlds-largest-wildlife-crossing-opens-over-la-freeway/",
+    "published_at": "2026-12-07T00:00:11.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_1oclhja",
+    "headline": "How dogs process human speech: consonants first, just like us",
+    "summary": "People talk to dogs constantly. We narrate walks, ask questions we don’t expect answers to and repeat the same few phrases dozens of times a day. Most of us assume the dog catches a familiar word here and there along…",
+    "category": "animals",
+    "country": {
+      "code": "US",
+      "name": "United States",
+      "flag": "🇺🇸"
+    },
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/how-dogs-process-human-speech-consonants-first-just-like-us/",
+    "published_at": "2026-12-04T00:00:14.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_pp67o4",
+    "headline": "What to feed birds in winter to keep your feeder busy until spring",
+    "summary": "There’s something about a frosty morning that makes you want to look after the small creatures outside your window. The grass is stiff and white, your breath hangs in the air when you step out with the recycling, and…",
+    "category": "animals",
+    "country": null,
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/what-to-feed-birds-in-winter-to-keep-your-feeder-busy-until-spring/",
+    "published_at": "2026-12-02T00:00:50.000Z",
     "read_minutes": 2,
     "score": 3
   },
@@ -5052,18 +5064,6 @@
     "source": "Reasons to be Cheerful",
     "url": "https://reasonstobecheerful.world/east-kolkata-wetlands/",
     "published_at": "2026-08-13T08:00:12.000Z",
-    "read_minutes": 2,
-    "score": 2
-  },
-  {
-    "id": "s_1k856ol",
-    "headline": "Indigenous food sovereignty is one of the most overlooked conservation strategies (commentary)",
-    "summary": "As governments and conservation organizations search for solutions to the interconnected crises of biodiversity loss, climate change and food insecurity, they are overlooking one of the most effective approaches already…",
-    "category": "planet",
-    "country": null,
-    "source": "Mongabay",
-    "url": "https://news.mongabay.com/2026/08/indigenous-food-sovereignty-is-one-of-the-most-overlooked-conservation-strategies-commentary/",
-    "published_at": "2026-08-18T16:21:29.000Z",
     "read_minutes": 2,
     "score": 2
   }
