@@ -588,6 +588,18 @@
     "score": 5
   },
   {
+    "id": "s_gp68l8",
+    "headline": "Students Fighting to Save Poached Plant Species That Only Exists Near Their Campus",
+    "summary": "Scientists at Santa Clara University are sparing no effort to save a one-of-a-kind wildflower as unique as their county. Commonly known as the Santa Clara Valley “liveforever,” this flowering succulent is a vital food…",
+    "category": "animals",
+    "country": null,
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus/",
+    "published_at": "2026-11-18T19:30:50.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
     "id": "s_16ruh0o",
     "headline": "Community Steps Up to Replace Teen Business Owner’s Stolen Landscaping Equipment",
     "summary": "When a Kansas business owner suffered the theft of some $20,000 in landscaping machinery, his community raised money to replace all of it. Sonny Gallardo started a landscape company when he was just in 6th grade. The…",
@@ -608,18 +620,6 @@
     "source": "Good News Network",
     "url": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
     "published_at": "2026-11-19T12:30:10.000Z",
-    "read_minutes": 2,
-    "score": 4
-  },
-  {
-    "id": "s_gp68l8",
-    "headline": "Students Fighting to Save Poached Plant Species That Only Exists Near Their Campus",
-    "summary": "Scientists at Santa Clara University are sparing no effort to save a one-of-a-kind wildflower as unique as their county. Commonly known as the Santa Clara Valley “liveforever,” this flowering succulent is a vital food…",
-    "category": "animals",
-    "country": null,
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus/",
-    "published_at": "2026-11-18T19:30:50.000Z",
     "read_minutes": 2,
     "score": 4
   },
@@ -3068,42 +3068,6 @@
     "score": 4
   },
   {
-    "id": "s_ih5u48",
-    "headline": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-    "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
-    "published_at": "2026-12-09T02:50:20.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_dyc38",
-    "headline": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-    "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-    "published_at": "2026-12-05T21:29:51.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_kr4qjv",
-    "headline": "A natural antibiotic disarms a deadly fungus without killing it",
-    "summary": "Researchers have discovered that a naturally occurring bacterial antibiotic called gladiolin can effectively switch off the aggressive behavior of a potentially deadly fungus. It tricks Candida albicans into rapidly…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
-    "published_at": "2026-12-07T09:35:53.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
     "id": "s_k7d0sv",
     "headline": "Tiny flaws in a strange metal unlock a century-old quantum mystery",
     "summary": "Scientists at Columbia University have trapped electron waves inside a metal for the first time, confirming a nearly century-old quantum prediction. Despite having countless possible escape routes, the electrons remain…",
@@ -3136,6 +3100,42 @@
     "source": "ScienceDaily",
     "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
     "published_at": "2026-12-02T03:25:23.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_ih5u48",
+    "headline": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+    "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+    "published_at": "2026-12-09T02:50:20.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_dyc38",
+    "headline": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+    "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+    "published_at": "2026-12-05T21:29:51.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_kr4qjv",
+    "headline": "A natural antibiotic disarms a deadly fungus without killing it",
+    "summary": "Researchers have discovered that a naturally occurring bacterial antibiotic called gladiolin can effectively switch off the aggressive behavior of a potentially deadly fungus. It tricks Candida albicans into rapidly…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+    "published_at": "2026-12-07T09:35:53.000Z",
     "read_minutes": 2,
     "score": 3
   },
