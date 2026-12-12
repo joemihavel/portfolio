@@ -588,18 +588,6 @@
     "score": 5
   },
   {
-    "id": "s_gp68l8",
-    "headline": "Students Fighting to Save Poached Plant Species That Only Exists Near Their Campus",
-    "summary": "Scientists at Santa Clara University are sparing no effort to save a one-of-a-kind wildflower as unique as their county. Commonly known as the Santa Clara Valley “liveforever,” this flowering succulent is a vital food…",
-    "category": "animals",
-    "country": null,
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus/",
-    "published_at": "2026-11-18T19:30:50.000Z",
-    "read_minutes": 2,
-    "score": 4
-  },
-  {
     "id": "s_16ruh0o",
     "headline": "Community Steps Up to Replace Teen Business Owner’s Stolen Landscaping Equipment",
     "summary": "When a Kansas business owner suffered the theft of some $20,000 in landscaping machinery, his community raised money to replace all of it. Sonny Gallardo started a landscape company when he was just in 6th grade. The…",
@@ -612,14 +600,86 @@
     "score": 4
   },
   {
-    "id": "s_1x4wsea",
-    "headline": "Over 100 Cave Bear Skeletons Found in ‘Sensational’ Discovery by Alpine Guide",
-    "summary": "The “sensational” discovery of a cave containing the skeletons of over 100 extinct cave bears has been revealed by local authorities. Kept secret to prevent looting, the incredible assemblage of thousands of bones will…",
-    "category": "science",
+    "id": "s_gp68l8",
+    "headline": "Students Fighting to Save Poached Plant Species That Only Exists Near Their Campus",
+    "summary": "Scientists at Santa Clara University are sparing no effort to save a one-of-a-kind wildflower as unique as their county. Commonly known as the Santa Clara Valley “liveforever,” this flowering succulent is a vital food…",
+    "category": "animals",
     "country": null,
     "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
-    "published_at": "2026-11-19T12:30:10.000Z",
+    "url": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus/",
+    "published_at": "2026-11-18T19:30:50.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_1kqlcd7",
+    "headline": "Armenia’s drive to replant its forests faces hurdles from weak institutions, clashing land interests",
+    "summary": "After decades of degradation and destruction, Armenia is trying to rebuild its natural capital, with ambitious national targets to reestablish forests across the country. From the country’s greener northern reaches…",
+    "category": "planet",
+    "country": null,
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/armenias-drive-to-replant-its-forests-faces-hurdles-from-weak-institutions-clashing-land-uses/",
+    "published_at": "2026-12-10T17:52:21.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_jgp9th",
+    "headline": "A popular superfood could help fight vitamin B12 deficiency",
+    "summary": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+    "published_at": "2026-12-10T11:35:19.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_1fq683a",
+    "headline": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+    "summary": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are…",
+    "category": "planet",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+    "published_at": "2026-12-10T03:10:07.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_1ysoqgu",
+    "headline": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+    "summary": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a…",
+    "category": "planet",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+    "published_at": "2026-12-09T03:53:33.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_1ddquaw",
+    "headline": "Popular sweeteners may have hidden effects that last for generations",
+    "summary": "Scientists discovered that sucralose and stevia can disrupt gut bacteria and alter metabolic health markers in mice, with some effects persisting for two generations. Sucralose produced particularly lasting changes…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
+    "published_at": "2026-12-08T04:37:14.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_142teh",
+    "headline": "Stretching diamonds unlocks a hidden quantum power",
+    "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+    "published_at": "2026-12-07T09:43:30.000Z",
     "read_minutes": 2,
     "score": 4
   },
@@ -636,6 +696,18 @@
     "score": 4
   },
   {
+    "id": "s_gs0c8",
+    "headline": "Tiny grains of sand could reveal what Mars was like billions of years ago",
+    "summary": "Stanford researchers have discovered that sand dunes act as natural wind speedometers, with grain size revealing how fast the winds that formed them were blowing. The finding could unlock billions of years of hidden…",
+    "category": "planet",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+    "published_at": "2026-12-08T12:49:00.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
     "id": "s_1dngi09",
     "headline": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
     "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this…",
@@ -644,6 +716,98 @@
     "source": "ScienceDaily",
     "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
     "published_at": "2026-12-04T07:36:17.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_bjkn2d",
+    "headline": "Next-generation ALMA Band 6 receiver achieves first light",
+    "summary": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light. For the first time, the prototype detected radio signals from the sky on an ALMA…",
+    "category": "science",
+    "country": null,
+    "source": "Phys.org",
+    "url": "https://phys.org/news/2026-12-generation-alma-band.html",
+    "published_at": "2026-12-11T22:00:04.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_quzz18",
+    "headline": "Fresh look at a Brazilian fossil sheds light on how bird and crocodile lineages diverged",
+    "summary": "Birds and crocodiles share common ancestors: Both belong to a group known as archosaurs, which originated more than 250 million years ago and also includes the extinct dinosaurs. However, exactly how the evolutionary…",
+    "category": "animals",
+    "country": {
+      "code": "BR",
+      "name": "Brazil",
+      "flag": "🇧🇷"
+    },
+    "source": "Phys.org",
+    "url": "https://phys.org/news/2026-12-fresh-brazilian-fossil-bird-crocodile.html",
+    "published_at": "2026-12-11T15:40:08.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_rg1nkn",
+    "headline": "Researchers in Ethiopia Unearthed the Earliest Evidence of Human Ancestors Butchering an Elephant, 2.6 Million Years Ago",
+    "summary": "Scientists found fossilized bones with cut marks, surrounded by hundreds of stone tools, as well as evidence that hominins may have competed with prehistoric crocodiles and hyenas for the bounty",
+    "category": "animals",
+    "country": {
+      "code": "ET",
+      "name": "Ethiopia",
+      "flag": "🇪🇹"
+    },
+    "source": "Smithsonian",
+    "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
+    "published_at": "2026-12-11T13:10:00.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_13mbn2a",
+    "headline": "The World's Largest Wildlife Bridge Opens Near Los Angeles. It Should Help Pumas Bounce Back From the Brink of Local Extinction",
+    "summary": "The Wallis Annenberg Wildlife Crossing is a nearly 13-acre bridge that will help animals travel across a deadly eight-lane stretch of Highway 101 around 33 miles from downtown L.A.",
+    "category": "animals",
+    "country": null,
+    "source": "Smithsonian",
+    "url": "https://www.smithsonianmag.com/smart-news/the-worlds-largest-wildlife-bridge-opens-near-los-angeles-it-should-help-pumas-bounce-back-from-the-brink-of-local-extinction-180989982/",
+    "published_at": "2026-12-04T18:58:41.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_13f05lr",
+    "headline": "This Utah county is known for skiing. It’s losing snow fast.",
+    "summary": "In Summit County, warmer winters mean shorter ski seasons and unexpected challenges for farmers.",
+    "category": "planet",
+    "country": null,
+    "source": "Grist",
+    "url": "https://grist.org/climate/utah-snowpack-ski-resorts-climate/",
+    "published_at": "2026-12-11T09:30:00.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_1qyc8dx",
+    "headline": "The world just got its first taste of life at 2C of warming",
+    "summary": "November was marked by droughts, floods, and enough heat to pass a major climate milestone, according to a new report.",
+    "category": "planet",
+    "country": null,
+    "source": "Grist",
+    "url": "https://grist.org/extreme-weather/world-climate-2c-warming-el-nino-november/",
+    "published_at": "2026-12-10T03:00:00.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_1x4wsea",
+    "headline": "Over 100 Cave Bear Skeletons Found in ‘Sensational’ Discovery by Alpine Guide",
+    "summary": "The “sensational” discovery of a cave containing the skeletons of over 100 extinct cave bears has been revealed by local authorities. Kept secret to prevent looting, the incredible assemblage of thousands of bones will…",
+    "category": "science",
+    "country": null,
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
+    "published_at": "2026-11-19T12:30:10.000Z",
     "read_minutes": 2,
     "score": 4
   },
@@ -668,18 +832,6 @@
     "source": "ScienceDaily",
     "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
     "published_at": "2026-12-03T14:58:39.000Z",
-    "read_minutes": 2,
-    "score": 4
-  },
-  {
-    "id": "s_13mbn2a",
-    "headline": "The World's Largest Wildlife Bridge Opens Near Los Angeles. It Should Help Pumas Bounce Back From the Brink of Local Extinction",
-    "summary": "The Wallis Annenberg Wildlife Crossing is a nearly 13-acre bridge that will help animals travel across a deadly eight-lane stretch of Highway 101 around 33 miles from downtown L.A.",
-    "category": "animals",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/the-worlds-largest-wildlife-bridge-opens-near-los-angeles-it-should-help-pumas-bounce-back-from-the-brink-of-local-extinction-180989982/",
-    "published_at": "2026-12-04T18:58:41.000Z",
     "read_minutes": 2,
     "score": 4
   },
@@ -3068,6 +3220,18 @@
     "score": 4
   },
   {
+    "id": "s_ih5u48",
+    "headline": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+    "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+    "published_at": "2026-12-09T02:50:20.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
     "id": "s_fkwm8",
     "headline": "Saturn’s icy moon may be making alien life easier to find",
     "summary": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that…",
@@ -3076,6 +3240,18 @@
     "source": "ScienceDaily",
     "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
     "published_at": "2026-12-08T13:42:23.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_dyc38",
+    "headline": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+    "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+    "published_at": "2026-12-05T21:29:51.000Z",
     "read_minutes": 2,
     "score": 3
   },
@@ -3104,6 +3280,18 @@
     "score": 3
   },
   {
+    "id": "s_v1swd1",
+    "headline": "See the First Dazzling Images Snapped by NASA's Nancy Grace Roman Space Telescope, Which Is Still En Route to Its Final Destination",
+    "summary": "Over the next several years, the telescope will capture enormous swaths of outer space in fine detail as it hunts for exoplanets, explores galaxies and probes dark matter and dark energy",
+    "category": "science",
+    "country": null,
+    "source": "Smithsonian",
+    "url": "https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/",
+    "published_at": "2026-12-07T21:50:14.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
     "id": "s_k5y6od",
     "headline": "Uranus and Neptune look like twins, but their origins may be worlds apart",
     "summary": "Uranus and Neptune may look like planetary twins, but their hidden chemistry suggests they have remarkably different origins. Using atmospheric observations and sophisticated computer models, an international team of…",
@@ -3124,30 +3312,6 @@
     "source": "ScienceDaily",
     "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
     "published_at": "2026-12-02T03:25:23.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_ih5u48",
-    "headline": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-    "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
-    "published_at": "2026-12-09T02:50:20.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_dyc38",
-    "headline": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-    "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-    "published_at": "2026-12-05T21:29:51.000Z",
     "read_minutes": 2,
     "score": 3
   },
@@ -3204,18 +3368,6 @@
     "source": "Phys.org",
     "url": "https://phys.org/news/2026-12-undergraduate-student-snake-species-year.html",
     "published_at": "2026-12-07T22:10:05.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_v1swd1",
-    "headline": "See the First Dazzling Images Snapped by NASA's Nancy Grace Roman Space Telescope, Which Is Still En Route to Its Final Destination",
-    "summary": "Over the next several years, the telescope will capture enormous swaths of outer space in fine detail as it hunts for exoplanets, explores galaxies and probes dark matter and dark energy",
-    "category": "science",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/",
-    "published_at": "2026-12-07T21:50:14.000Z",
     "read_minutes": 2,
     "score": 3
   },
@@ -4918,153 +5070,5 @@
     "published_at": "2026-07-15T18:47:10.000Z",
     "read_minutes": 2,
     "score": 3
-  },
-  {
-    "id": "s_r4a7ux",
-    "headline": "In a First, Astronomers Find Sugar in the Space Between Stars, Providing New Clues About the Origins of Life on Earth",
-    "summary": "Sugars are crucial components of RNA and DNA, the basis of all known organisms alive today. In a new study, the sugar erythrulose was detected in a gas- and dust-filled cloud near the center of our Milky Way galaxy",
-    "category": "science",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/in-a-first-astronomers-find-sugar-in-the-space-between-stars-providing-new-clues-about-the-origins-of-life-on-earth-180989122/",
-    "published_at": "2026-07-15T14:00:00.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_1b5waz2",
-    "headline": "An English King's Bones Were Moved Over Centuries and Eventually Lost. One Researcher Claims He Discovered Their Location—Under a Parking Lot",
-    "summary": "Alfred the Great defended Wessex from the Vikings. Researchers have been searching for his remains for years after their resting place in an abbey was disturbed",
-    "category": "culture",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/an-english-kings-bones-were-moved-over-centuries-and-eventually-lost-one-researcher-claims-he-discovered-their-location-under-a-parking-lot-180989121/",
-    "published_at": "2026-07-14T20:37:52.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_t46qyr",
-    "headline": "Scientists Just Learned That This Bat Eats Birds Midflight. A Renaissance Painter May Have Known About It Hundreds of Years Ago",
-    "summary": "Last fall, scientists reported the first known recordings of greater noctule bats hunting and feasting on songbirds during night flights. But a 17th-century artwork by Jan Brueghel the Elder seems to depict the species…",
-    "category": "culture",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/scientists-just-learned-that-this-bat-eats-birds-midflight-a-renaissance-painter-may-have-known-about-it-hundreds-of-years-ago-180989096/",
-    "published_at": "2026-07-09T16:17:58.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_95xcv6",
-    "headline": "Can You Guess the Origins of Papyrus Fragments or Painted Ceramics? A College Student Turned the Met's Open-Access Database Into an Online Game",
-    "summary": "If you consider yourself an art history buff, test your smarts with Anthropeum. The game pulls ten images from the Met's open-access archive and challenges players to identify each artifact's time and place of origin",
-    "category": "culture",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/can-you-guess-the-origins-of-papyrus-fragments-or-painted-ceramics-a-college-student-turned-the-mets-open-access-database-into-an-online-game-180989080/",
-    "published_at": "2026-07-07T17:09:01.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_1g1zick",
-    "headline": "A New Expedition Will Create 3D Digital Twins of Polar Shipwrecks Tied to Voyages of Rival Explorers Who Raced to the South Pole",
-    "summary": "Robert Falcon Scott led an expedition aboard the ship ‘Terra Nova’ and Ernest Shackleton led one from the ship ‘Quest’—but neither explorer got to plant the first flag in the heart of Antarctica",
-    "category": "achievement",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/a-new-expeditiion-will-create-3d-digital-twins-of-polar-shipwrecks-tied-to-voyages-of-rival-explorers-who-raced-to-the-south-pole-180989074/",
-    "published_at": "2026-07-06T17:44:29.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_ypf1a7",
-    "headline": "Scientists Have Deciphered the Surviving Fragments of a 2,000-Year-Old Philosophical Treatise Frozen in Time by Mount Vesuvius' Eruption",
-    "summary": "The papyrus manuscript was part of a vast library preserved by volcanic ash. Now, the remaining passages—which examine ethics, knowledge and human nature—are accessible for the first time since 79 C.E.",
-    "category": "culture",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/scientists-have-deciphered-the-surviving-fragments-of-a-2000-year-old-philosophical-treatise-frozen-in-time-by-mount-vesuvius-eruption-180989036/",
-    "published_at": "2026-06-26T19:51:06.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_f28foc",
-    "headline": "Were Vikings Really ‘Uncivilized’ Barbarians? Large Textile-Production Site Discovered in Denmark Challenges That Stereotype",
-    "summary": "The massive settlement, which spans more than a million square feet, likely dates to the late Iron Age or early Viking Age between 600 and 950 C.E.",
-    "category": "culture",
-    "country": {
-      "code": "DK",
-      "name": "Denmark",
-      "flag": "🇩🇰"
-    },
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/large-textile-production-site-discovered-in-denmark-challenges-the-stereotype-of-vikings-as-uncivilized-barbarians-180989014/",
-    "published_at": "2026-06-24T21:31:17.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_196y7ai",
-    "headline": "The World's First Nuclear Clocks Are Ticking, Opening a New Way to Investigate Dark Matter and Other Mysteries of Physics",
-    "summary": "Two independent teams of scientists have created the first functional clocks that can keep ultraprecise time using the nuclei of a radioactive element",
-    "category": "science",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/the-worlds-first-nuclear-clocks-are-ticking-opening-a-new-way-to-investigate-dark-matter-and-other-mysteries-of-physics-180989002/",
-    "published_at": "2026-06-24T16:37:19.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_aeazp3",
-    "headline": "The First Edition of Emily Brontë's 'Wuthering Heights' Contained Incorrect Page Numbers, Missing Punctuation and Three Misspellings of the Word 'Heights'",
-    "summary": "The haunting story set against the Yorkshire moors would become one of the most renowned novels of the 19th century. Now, a rare first-edition copy is heading to auction",
-    "category": "culture",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/the-first-edition-of-emily-brontes-wuthering-heights-contained-incorrect-page-numbers-missing-punctuation-and-three-misspellings-of-the-word-heights-180989005/",
-    "published_at": "2026-06-24T11:00:00.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_n08j6v",
-    "headline": "Scientists May Have Discovered the Origins of the Euphrates River, Which Helped Nurture Some of the Earliest Known Civilizations",
-    "summary": "The famous waterway began as two rivers, a new study suggests. Tectonic activity around five million years ago probably made them change course and merge, helping to birth the Fertile Crescent",
-    "category": "planet",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/scientists-may-have-discovered-the-origins-of-the-euphrates-river-which-helped-nurture-some-of-the-earliest-known-civilizations-180988966/",
-    "published_at": "2026-06-22T20:51:25.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_156pt2v",
-    "headline": "Rage workouts don’t calm you down, research finds. Here’s what does.",
-    "summary": "BY THE OPTIMIST DAILY EDITORIAL TEAM Slamming tires with a sledgehammer, pummeling a punching bag, running yourself into the ground when you’re furious: the premise behind rage workouts is that intense physical exertion…",
-    "category": "science",
-    "country": null,
-    "source": "The Optimist Daily",
-    "url": "https://www.optimistdaily.com/2026/08/rage-workouts-dont-calm-you-down-research-finds-heres-what-does/",
-    "published_at": "2026-08-19T00:00:28.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_16ep0x0",
-    "headline": "270,000 Square Miles Around Easter Island to Become Indigenous-Managed Ocean Reserve",
-    "summary": "As one of the most isolated landmasses on Earth, residents of Rapa Nui, or Easter Island, rely on the bounty of the ocean more than most. It’s as good a place as any to institute marine environment protections, and…",
-    "category": "planet",
-    "country": null,
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/270000-square-miles-around-easter-island-to-become-indigenous-managed-ocean-reserve/",
-    "published_at": "2026-08-17T13:00:48.000Z",
-    "read_minutes": 2,
-    "score": 2
   }
 ]
