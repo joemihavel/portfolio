@@ -588,6 +588,22 @@
     "score": 5
   },
   {
+    "id": "s_xhp2v0",
+    "headline": "One-of-a-Kind Refuge to 200,000 Walrus Protected Forever in Alaska",
+    "summary": "American conservationists have secured protections for a truly unique-in-the-world ecosystem along the state’s Bering Sea coastline. Home to the largest concentrations of Pacific walrus found anywhere in North America…",
+    "category": "animals",
+    "country": {
+      "code": "US",
+      "name": "United States",
+      "flag": "🇺🇸"
+    },
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/one-of-a-kind-refuge-to-200000-walrus-protected-forever-in-alaska/",
+    "published_at": "2026-11-23T16:04:07.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
     "id": "s_gp68l8",
     "headline": "Students Fighting to Save Poached Plant Species That Only Exists Near Their Campus",
     "summary": "Scientists at Santa Clara University are sparing no effort to save a one-of-a-kind wildflower as unique as their county. Commonly known as the Santa Clara Valley “liveforever,” this flowering succulent is a vital food…",
@@ -5056,18 +5072,6 @@
     "source": "Smithsonian",
     "url": "https://www.smithsonianmag.com/smart-news/new-womens-pro-baseball-league-teams-are-named-for-these-pioneering-women-giving-female-players-another-league-of-their-own-180989159/",
     "published_at": "2026-07-20T19:34:12.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_x6yyge",
-    "headline": "A.I. Music Is Already Here. To Protect Human Artists, the Record Industry Proposes New Labels, Like Those for Explicit Lyrics",
-    "summary": "The proposal comes as A.I.-generated music makes up an increasing share of what’s available on streaming platforms",
-    "category": "achievement",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/ai-music-is-already-here-to-protect-human-artists-the-record-industry-proposes-labels-for-it-like-those-for-explicit-lyrics-180989128/",
-    "published_at": "2026-07-15T18:47:10.000Z",
     "read_minutes": 2,
     "score": 3
   }
