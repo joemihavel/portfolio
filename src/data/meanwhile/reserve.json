@@ -588,18 +588,6 @@
     "score": 5
   },
   {
-    "id": "s_1x4wsea",
-    "headline": "Over 100 Cave Bear Skeletons Found in ‘Sensational’ Discovery by Alpine Guide",
-    "summary": "The “sensational” discovery of a cave containing the skeletons of over 100 extinct cave bears has been revealed by local authorities. Kept secret to prevent looting, the incredible assemblage of thousands of bones will…",
-    "category": "science",
-    "country": null,
-    "source": "Good News Network",
-    "url": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
-    "published_at": "2026-11-19T12:30:10.000Z",
-    "read_minutes": 2,
-    "score": 4
-  },
-  {
     "id": "s_gp68l8",
     "headline": "Students Fighting to Save Poached Plant Species That Only Exists Near Their Campus",
     "summary": "Scientists at Santa Clara University are sparing no effort to save a one-of-a-kind wildflower as unique as their county. Commonly known as the Santa Clara Valley “liveforever,” this flowering succulent is a vital food…",
@@ -608,6 +596,18 @@
     "source": "Good News Network",
     "url": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus/",
     "published_at": "2026-11-18T19:30:50.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_1x4wsea",
+    "headline": "Over 100 Cave Bear Skeletons Found in ‘Sensational’ Discovery by Alpine Guide",
+    "summary": "The “sensational” discovery of a cave containing the skeletons of over 100 extinct cave bears has been revealed by local authorities. Kept secret to prevent looting, the incredible assemblage of thousands of bones will…",
+    "category": "science",
+    "country": null,
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
+    "published_at": "2026-11-19T12:30:10.000Z",
     "read_minutes": 2,
     "score": 4
   },
