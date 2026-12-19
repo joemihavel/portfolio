@@ -588,6 +588,30 @@
     "score": 5
   },
   {
+    "id": "s_b7qzl9",
+    "headline": "Ancient cave walls have been hiding human DNA for thousands of years",
+    "summary": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+    "published_at": "2026-12-17T02:04:31.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_13hsqa5",
+    "headline": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+    "summary": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+    "published_at": "2026-12-16T00:19:24.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
     "id": "s_xhp2v0",
     "headline": "One-of-a-Kind Refuge to 200,000 Walrus Protected Forever in Alaska",
     "summary": "American conservationists have secured protections for a truly unique-in-the-world ecosystem along the state’s Bering Sea coastline. Home to the largest concentrations of Pacific walrus found anywhere in North America…",
@@ -5044,34 +5068,6 @@
     "source": "Smithsonian",
     "url": "https://www.smithsonianmag.com/smart-news/a-new-world-record-in-the-greased-pole-walk-brought-extra-excitement-to-this-years-world-eskimo-indian-olumpics-in-alaska-180989164/",
     "published_at": "2026-07-22T13:42:30.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_1o8dsp4",
-    "headline": "Could Life Exist on This Nearby World? In a First, Astronomers Find an Atmosphere on an Earth-Like Exoplanet in the Habitable Zone",
-    "summary": "While the celestial body seems to host three features that could make a livable environment—an atmosphere, a rocky composition and a temperature that could allow liquid water to sit on the surface—researchers have not…",
-    "category": "culture",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/could-life-exist-on-this-nearby-world-in-a-first-astronomers-find-an-atmosphere-on-an-earth-like-exoplanet-in-the-habitable-zone-180989149/",
-    "published_at": "2026-07-21T16:23:23.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_5q2d3r",
-    "headline": "New Women's Pro Baseball League Teams Are Named for These Pioneering American Women, Giving Female Players Another League of Their Own",
-    "summary": "The Firebells, Heights, Queens and Hunters—of San Francisco, New York, Los Angeles and Boston—were inspired by an honorary firefighter, a civil rights activist, a first basewoman and a physician",
-    "category": "culture",
-    "country": {
-      "code": "US",
-      "name": "United States",
-      "flag": "🇺🇸"
-    },
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/new-womens-pro-baseball-league-teams-are-named-for-these-pioneering-women-giving-female-players-another-league-of-their-own-180989159/",
-    "published_at": "2026-07-20T19:34:12.000Z",
     "read_minutes": 2,
     "score": 3
   }
