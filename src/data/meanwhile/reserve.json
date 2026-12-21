@@ -588,6 +588,30 @@
     "score": 5
   },
   {
+    "id": "s_12bq5ro",
+    "headline": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+    "summary": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+    "published_at": "2026-12-16T12:15:43.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_157nzde",
+    "headline": "Your voice may reveal how fast your brain and body are aging",
+    "summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+    "published_at": "2026-12-18T10:47:39.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
     "id": "s_b7qzl9",
     "headline": "Ancient cave walls have been hiding human DNA for thousands of years",
     "summary": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and…",
@@ -5036,38 +5060,6 @@
     "source": "Smithsonian",
     "url": "https://www.smithsonianmag.com/smart-news/how-did-some-reptiles-lose-their-limbs-to-become-snakes-an-80-million-year-old-fossil-helps-uncover-the-winding-evolutionary-history-180989203/",
     "published_at": "2026-07-29T17:20:31.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_1bmf4ru",
-    "headline": "Art Sleuths Discovered a Lost and ‘Enormously Important’ Portrait of an Elite Indian Woman by This Pioneering Scottish Painter",
-    "summary": "Katherine Read was one of the most fashionable portrait creators in London before she moved to India. She found success portraying women and children",
-    "category": "culture",
-    "country": {
-      "code": "GB",
-      "name": "United Kingdom",
-      "flag": "🇬🇧"
-    },
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/art-sleuths-discovered-a-long-lost-and-enormously-important-portrait-of-an-elite-indian-woman-by-this-pioneering-scottish-painter-180989201/",
-    "published_at": "2026-07-27T17:33:05.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_1xu2i2y",
-    "headline": "A New World Record in the Greased Pole Walk Brought Extra Excitement to This Year's World Eskimo-Indian Olympics in Alaska",
-    "summary": "A 45-year-old record fell at the annual sporting event, which celebrates Indigenous athleticism and culture with events including the knuckle hop and the Alaskan high kick",
-    "category": "achievement",
-    "country": {
-      "code": "IN",
-      "name": "India",
-      "flag": "🇮🇳"
-    },
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/a-new-world-record-in-the-greased-pole-walk-brought-extra-excitement-to-this-years-world-eskimo-indian-olumpics-in-alaska-180989164/",
-    "published_at": "2026-07-22T13:42:30.000Z",
     "read_minutes": 2,
     "score": 3
   }
