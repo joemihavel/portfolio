@@ -588,6 +588,30 @@
     "score": 5
   },
   {
+    "id": "s_1nhk69g",
+    "headline": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+    "summary": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+    "published_at": "2026-12-22T19:08:51.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_1svig35",
+    "headline": "A scorpion the size of a coffee table roamed Earth before trees existed",
+    "summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+    "published_at": "2026-12-15T12:52:46.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
     "id": "s_12bq5ro",
     "headline": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
     "summary": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising…",
@@ -5028,38 +5052,6 @@
     "source": "Smithsonian",
     "url": "https://www.smithsonianmag.com/smart-news/mysterious-shapes-hidden-beneath-the-amazon-canopy-reveal-a-sprawling-ancient-civilization-much-bigger-than-researchers-expected-180989236/",
     "published_at": "2026-07-31T13:47:31.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_f5obap",
-    "headline": "Audio Engineers Restored Hidden Notes and Revealed Lost Instruments in This New Treasure Trove of Songs by the Pioneering 'Mother of the Blues'",
-    "summary": "The 118-track collection is the most complete set ever compiled of recordings by American blues icon Ma Rainey",
-    "category": "culture",
-    "country": {
-      "code": "US",
-      "name": "United States",
-      "flag": "🇺🇸"
-    },
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/audio-engineers-restored-hidden-notes-and-revealed-lost-instruments-in-this-new-treasure-trove-of-songs-by-the-pioneering-mother-of-the-blues-180989228/",
-    "published_at": "2026-07-30T20:14:54.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_u60zs6",
-    "headline": "A Man Unearthed a Mysterious Metal Object Sticking Straight Up From the Ground. It Turned Out to Be a 2,700-Year-Old Sword",
-    "summary": "Marcin Wiśniewski found the weapon while metal detecting in a forest near the Polish city of Gdańsk. Experts told him that it likely dates to between 900 and 700 B.C.E.",
-    "category": "planet",
-    "country": {
-      "code": "PL",
-      "name": "Poland",
-      "flag": "🇵🇱"
-    },
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/a-man-unearthed-a-mysterious-metal-object-sticking-straight-up-from-the-ground-it-turned-out-to-be-a-2700-year-old-sword-180989232/",
-    "published_at": "2026-07-30T17:01:02.000Z",
     "read_minutes": 2,
     "score": 3
   }
