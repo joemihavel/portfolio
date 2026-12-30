@@ -588,6 +588,18 @@
     "score": 5
   },
   {
+    "id": "s_cc35tf",
+    "headline": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+    "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The…",
+    "category": "science",
+    "country": null,
+    "source": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+    "published_at": "2026-12-17T05:57:12.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
     "id": "s_1nhk69g",
     "headline": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
     "summary": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of…",
@@ -3320,6 +3332,42 @@
     "score": 4
   },
   {
+    "id": "s_fb0nc8",
+    "headline": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
+    "summary": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when…",
+    "category": "science",
+    "country": null,
+    "source": "Phys.org",
+    "url": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
+    "published_at": "2026-12-28T20:00:01.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_12ayeqm",
+    "headline": "Scientists build a nickel-based Prussian blue analog once thought impossible",
+    "summary": "A research team led by Kyushu University has synthesized the first Prussian blue analog (PBA) whose three-dimensional framework has nickel ions at every metal site, a structure long thought to be impossible. In lab…",
+    "category": "science",
+    "country": null,
+    "source": "Phys.org",
+    "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
+    "published_at": "2026-12-28T19:30:01.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_3gfgm4",
+    "headline": "Watch a Black Seadevil Slurp Prey Into its Toothy Mouth in the First Known Footage of a Deep-Sea Anglerfish Feeding",
+    "summary": "The video of a female humpback anglerfish, also called a black seadevil, demonstrates that the predators use a technique known as \"gape-and-suck,\" in which they open their mouths wide to create negative pressure that…",
+    "category": "culture",
+    "country": null,
+    "source": "Smithsonian",
+    "url": "https://www.smithsonianmag.com/smart-news/watch-a-black-seadevil-slurp-prey-into-its-toothy-mouth-in-the-first-known-footage-of-a-deep-sea-anglerfish-feeding-180990060/",
+    "published_at": "2026-12-16T19:15:00.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
     "id": "s_ih5u48",
     "headline": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
     "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain…",
@@ -4996,62 +5044,6 @@
     "source": "Smithsonian",
     "url": "https://www.smithsonianmag.com/smart-news/these-early-biplanes-documented-the-arctic-captured-newsreel-footage-and-witnessed-lindberghs-historic-flight-now-a-rare-example-will-hang-in-a-museum-180989253/",
     "published_at": "2026-08-04T15:17:49.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_16hgf62",
-    "headline": "After Receiving a Custom Experimental Medicine, a Teen With a Rare Genetic Disorder Walked on His Own for the First Time",
-    "summary": "The patient's genetic disorder causes frequent seizures and developmental delays. His progress, along with that of another boy who received a similar personalized treatment, highlights the promise—and challenges—of…",
-    "category": "culture",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/after-receiving-a-custom-experimental-medicine-a-teen-with-a-rare-genetic-disorder-walked-on-his-own-for-the-first-time-180989230/",
-    "published_at": "2026-08-03T17:31:49.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_nz0y2w",
-    "headline": "Smallpox DNA Hidden for Centuries in Mummies Found in Chile Suggests European Colonists Brought the Virus to the Americas",
-    "summary": "Researchers say they found the first direct, molecular proof of the deadly trajectory the virus took",
-    "category": "culture",
-    "country": {
-      "code": "CL",
-      "name": "Chile",
-      "flag": "🇨🇱"
-    },
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/smallpox-dna-hidden-for-centuries-in-mummies-found-in-chile-suggests-european-colonists-brought-the-virus-to-the-americas-180989244/",
-    "published_at": "2026-08-03T15:27:18.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_yxb889",
-    "headline": "Antarctic Interior Hits Minus 119.4 Degrees Fahrenheit, Earth's Lowest Recorded Temperature in More Than a Decade",
-    "summary": "The record-setting cold at the Concordia research station comes just weeks after another part of the southernmost continent experienced the opposite extreme, with winter temperatures climbing to unprecedented highs",
-    "category": "science",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/antarctic-interior-hits-119-4-degrees-fahrenheit-earths-lowest-recorded-temperature-in-more-than-a-decade-180989231/",
-    "published_at": "2026-07-31T14:00:00.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_6eju06",
-    "headline": "Mysterious Shapes Hidden Beneath the Amazon Canopy Reveal a Sprawling Ancient Civilization Much Bigger Than Researchers Expected",
-    "summary": "Scientists recently discovered hundreds of monumental, geometric earthworks known as \"geoglyphs\" in northern Brazil from the Aquiry civilization",
-    "category": "culture",
-    "country": {
-      "code": "BR",
-      "name": "Brazil",
-      "flag": "🇧🇷"
-    },
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/mysterious-shapes-hidden-beneath-the-amazon-canopy-reveal-a-sprawling-ancient-civilization-much-bigger-than-researchers-expected-180989236/",
-    "published_at": "2026-07-31T13:47:31.000Z",
     "read_minutes": 2,
     "score": 3
   }
