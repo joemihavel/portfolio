@@ -144,6 +144,18 @@
     "score": 6
   },
   {
+    "id": "s_1w1n0b6",
+    "headline": "Five Fixes for Fresh Water Access",
+    "summary": "Wool that desalinates saltwater, paint that harvests dew, sponges that pull water from air: five fixes for the 2.1 billion people without safe water.",
+    "category": "planet",
+    "country": null,
+    "source": "Anthropocene",
+    "url": "https://www.anthropocenemagazine.org/2026/11/five-fixes-for-fresh-water-access/?utm_source=rss&utm_medium=rss&utm_campaign=five-fixes-for-fresh-water-access",
+    "published_at": "2026-11-14T00:04:04.000Z",
+    "read_minutes": 2,
+    "score": 5
+  },
+  {
     "id": "s_5stmjs",
     "headline": "Chihuahuas Seem to Carry a Tiny Bit of Coyote DNA—but That's Probably Not Why They Have Fearless Personalities",
     "summary": "New research suggests that coyote DNA makes up about 0.1 percent of the Chihuahua genome, likely the result of interbreeding between coyotes and the domesticated dog's ancestors long ago",
@@ -588,6 +600,58 @@
     "score": 5
   },
   {
+    "id": "s_ronzib",
+    "headline": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+    "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country’s northwest since the 90s. The medium-sized wild cat is also the first predator brought back under…",
+    "category": "animals",
+    "country": {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "flag": "🇸🇦"
+    },
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+    "published_at": "2026-12-30T16:30:14.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_1p20kku",
+    "headline": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+    "summary": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year. Named after the university’s badger mascot, Bucky’s Tuition Promise…",
+    "category": "communities",
+    "country": null,
+    "source": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+    "published_at": "2026-12-26T20:10:48.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_18otroo",
+    "headline": "In the Comoros, reforestation takes root when farmers pick the trees",
+    "summary": "On the steep slopes above Ngandzale, a village on the island of Anjouan in the Comoros, heavy rains used to carry away Ahmed Attoumane’s soil. Now tree roots hold it in place. “I gained more land because erosion had…",
+    "category": "planet",
+    "country": null,
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+    "published_at": "2027-01-01T01:56:32.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_16p28o2",
+    "headline": "Taiwan’s wind energy ambition collides with island’s endangered white dolphins",
+    "summary": "TAIPEI — Off Taiwan’s west coast, spotting a white dolphin has become something of a miracle. The reason is the number. First identified in 2002, the Taiwanese white dolphin (Sousa chinensis taiwanensis) is a subspecies…",
+    "category": "planet",
+    "country": null,
+    "source": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
+    "published_at": "2026-12-31T03:00:21.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
     "id": "s_cc35tf",
     "headline": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
     "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The…",
@@ -596,6 +660,42 @@
     "source": "ScienceDaily",
     "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
     "published_at": "2026-12-17T05:57:12.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_1ioexkj",
+    "headline": "Experiment finds first evidence of solar neutrino absorption on argon",
+    "summary": "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos, detecting their interactions with other…",
+    "category": "planet",
+    "country": null,
+    "source": "Phys.org",
+    "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+    "published_at": "2026-12-31T14:40:01.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_exs2mp",
+    "headline": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+    "summary": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that…",
+    "category": "science",
+    "country": null,
+    "source": "Phys.org",
+    "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+    "published_at": "2026-12-31T12:20:01.000Z",
+    "read_minutes": 2,
+    "score": 4
+  },
+  {
+    "id": "s_14f2zjy",
+    "headline": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
+    "summary": "A research team at the University of Regensburg has discovered how light can be used to selectively turn magnetic properties on and off in a material that is otherwise nonmagnetic. The physicists led by Professor Rupert…",
+    "category": "science",
+    "country": null,
+    "source": "Phys.org",
+    "url": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
+    "published_at": "2026-12-29T16:00:10.000Z",
     "read_minutes": 2,
     "score": 4
   },
@@ -3332,6 +3432,58 @@
     "score": 4
   },
   {
+    "id": "s_jx76c5",
+    "headline": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
+    "summary": "For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet…",
+    "category": "planet",
+    "country": null,
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2/",
+    "published_at": "2026-12-30T00:00:53.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_1q54xbn",
+    "headline": "WasteBar turns cigarette butt waste into food currency in the Netherlands",
+    "summary": "For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet…",
+    "category": "planet",
+    "country": {
+      "code": "NL",
+      "name": "Netherlands",
+      "flag": "🇳🇱"
+    },
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/wastebar-turns-cigarette-butt-waste-into-food-currency-in-the-netherlands-2/",
+    "published_at": "2026-12-30T00:00:45.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_19tnka7",
+    "headline": "How paying people to protect a rainforest is rewriting colonial history on a tiny African island",
+    "summary": "For many in 2026, doing good and making money stopped looking like a trade-off. Our Best of 2026 Business stories follow money into places it rarely goes and find business models that pay off for people and the planet…",
+    "category": "planet",
+    "country": null,
+    "source": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/2026/12/how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-history-on-a-tiny-african-island-2/",
+    "published_at": "2026-12-30T00:00:11.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
+    "id": "s_67l0al",
+    "headline": "Giant radio bubbles offer clues to the origin of odd radio circles",
+    "summary": "Astronomers have discovered two large, overlapping radio shells around the elliptical galaxy LEDA 217397. Each shell has a radius of nearly 114 kiloparsecs, or roughly 372,000 light-years. These structures may hold…",
+    "category": "science",
+    "country": null,
+    "source": "Phys.org",
+    "url": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
+    "published_at": "2026-12-30T14:30:02.000Z",
+    "read_minutes": 2,
+    "score": 3
+  },
+  {
     "id": "s_fb0nc8",
     "headline": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
     "summary": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when…",
@@ -4880,170 +5032,6 @@
     "source": "Mongabay",
     "url": "https://news.mongabay.com/2026/08/on-an-indonesian-island-an-ancient-ritual-evolves-to-protect-an-endangered-cockatoo/",
     "published_at": "2026-08-18T14:10:23.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_2s6vpy",
-    "headline": "One faulty gene copy can make the heart’s DNA fold the wrong way",
-    "summary": "Researchers have discovered that a gene linked to congenital heart disease acts like an architect for the heart cell’s DNA. Losing just one copy of TBX5 can cause the genome’s carefully folded 3D structure to unravel…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/08/260812015214.htm",
-    "published_at": "2026-08-13T13:46:14.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_1j4f74t",
-    "headline": "The adult brain can repair itself better than scientists thought",
-    "summary": "The adult brain may be far better at repairing itself than scientists once believed. In mice, researchers discovered a special group of support cells called astrocytes that respond to damaged brain tissue by rebuilding…",
-    "category": "science",
-    "country": null,
-    "source": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/08/260812015158.htm",
-    "published_at": "2026-08-12T12:43:16.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_48fqif",
-    "headline": "Why Are Some Octopuses So Smart? The Answer Might Lie in a Never-Before-Seen Mutation That Helps Them Accurately Build Proteins",
-    "summary": "Scientists discovered a strange feature in certain octopuses’ ribosomal RNA, molecules that create a 3D scaffold for cellular protein factories. It was found only in shallow-water creatures that have expanded nervous…",
-    "category": "culture",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/why-are-some-octopuses-so-smart-the-answer-might-lie-in-a-never-before-seen-mutation-that-helps-them-accurately-build-proteins-180989319/",
-    "published_at": "2026-08-19T16:00:10.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_1wmy85e",
-    "headline": "A Historian at MIT Discovered the Surprising Truth About This Chinese Label Long Thought to Be a Souvenir of the Boston Tea Party",
-    "summary": "The saga of the artifact displayed at Boston's Old South Meeting House demonstrates how the study of history evolves",
-    "category": "science",
-    "country": {
-      "code": "CN",
-      "name": "China",
-      "flag": "🇨🇳"
-    },
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/a-historian-at-mit-discovered-the-surprising-truth-about-this-chinese-label-long-thought-to-be-a-souvenir-of-the-boston-tea-party-180989328/",
-    "published_at": "2026-08-12T21:17:23.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_zl63by",
-    "headline": "For the First Time, an mRNA Flu Shot Will Be Available to Some People in the United States. Here's What You Should Know",
-    "summary": "The Food and Drug Administration just approved the new type of flu vaccine for adults ages 50 and older. It relies on the same technology as many Covid-19 jabs. However, it’s unclear whether insurance companies will pay…",
-    "category": "science",
-    "country": {
-      "code": "US",
-      "name": "United States",
-      "flag": "🇺🇸"
-    },
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/for-the-first-time-an-mrna-flu-shot-will-be-available-to-some-people-in-the-united-states-heres-what-you-should-know-180989305/",
-    "published_at": "2026-08-11T15:41:54.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_165iirj",
-    "headline": "This Dutch Painting Showed a 17th-Century Drinking Game Until Someone Smudged Out a Player, Spoiling the Fun. A Museum Just Restored the Imbibing Soldier",
-    "summary": "Pieter de Hooch was known for his 17th-century portrayals of domestic life. Some scenes suggested scandal or taught a moral",
-    "category": "culture",
-    "country": {
-      "code": "NL",
-      "name": "Netherlands",
-      "flag": "🇳🇱"
-    },
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/centuries-ago-this-soldier-was-smudged-out-of-a-famed-de-hooch-painting-restorers-have-painted-him-back-in-180989304/",
-    "published_at": "2026-08-10T19:24:11.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_1633upp",
-    "headline": "This Marine-Life Mosaic Discovered Near the Colosseum Offers a Surprising Clue—Its Building May Have Housed Firefighters in Ancient Rome",
-    "summary": "At the time of the structure's construction in the second century C.E., firefighting in ancient Rome was a formalized profession",
-    "category": "culture",
-    "country": {
-      "code": "IT",
-      "name": "Italy",
-      "flag": "🇮🇹"
-    },
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/this-marine-life-mosaic-discovered-near-the-colosseum-offers-a-surprising-clue-its-building-may-have-housed-firefighters-in-ancient-rome-180989273/",
-    "published_at": "2026-08-06T19:51:22.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_2y9lz",
-    "headline": "Metal Detectorists Thought They'd Hit the Jackpot When They Discovered a Gold Bracelet Dating to the Bronze Age. Then They Dug Up Two More",
-    "summary": "At first, Andy Crammond thought the object was a bull's nose ring. Other artifacts unearthed nearby include a Viking brooch, a Roman coin hoard and a Bronze Age ax head",
-    "category": "culture",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/metal-detectorists-thought-theyd-hit-the-jackpot-when-they-discovered-gold-bracelet-dating-to-bronze-age-then-they-found-two-more-180989272/",
-    "published_at": "2026-08-06T17:39:55.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_1gsxrlj",
-    "headline": "Fires and Financial Trouble Leave the Fate of Two Arts Buildings Uncertain in This Scottish City—Including a Century-Old Masterpiece",
-    "summary": "The historic Glasgow School of Art and the more modern Glasgow Centre for Contemporary Arts were both affected by a significant blaze in 2018",
-    "category": "communities",
-    "country": {
-      "code": "GB",
-      "name": "United Kingdom",
-      "flag": "🇬🇧"
-    },
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/fires-and-financial-trouble-leave-the-fate-of-a-few-arts-institutions-uncertain-in-this-scottish-city-including-a-century-old-art-nouveau-masterpiece-180989264/",
-    "published_at": "2026-08-06T15:35:23.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_uv6faj",
-    "headline": "A.I. Went to the Opera, Creating Images for an Anniversary Production of Wagner's 'Ring Cycle' at the Theater Where He First Staged the Masterpiece",
-    "summary": "It took Richard Wagner a quarter-century to complete the four-part opera. The new production, called \"10010110,\" uses generative artificial intelligence to explore the artwork’s evolution",
-    "category": "culture",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/ai-went-to-the-opera-projecting-images-for-an-anniversary-production-of-wagners-ring-cycle-at-the-theater-where-he-first-staged-the-masterpiece-180989270/",
-    "published_at": "2026-08-05T21:03:01.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_zvd2qm",
-    "headline": "The Danube River Has Fallen to Record-Low Water Levels, Revealing Nazi Warships, Bombs and Woolly Mammoth Bones In Its Channel",
-    "summary": "Residents and researchers are finding historic and prehistoric relics as Europe's second-longest river dries",
-    "category": "planet",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/the-danube-river-has-fallen-to-record-low-water-levels-revealing-nazi-warships-bombs-and-woolly-mammoth-bones-in-its-channel-180989255/",
-    "published_at": "2026-08-04T18:20:27.000Z",
-    "read_minutes": 2,
-    "score": 3
-  },
-  {
-    "id": "s_1pyvx40",
-    "headline": "These Early Biplanes Documented the Arctic, Captured Newsreel Footage and Witnessed Lindbergh's Historic Flight. Now, a Rare Example Will Hang in a Museum",
-    "summary": "The Cradle of Aviation Museum recently acquired a Curtiss Oriole, three-seat biplane manufactured at a nearby Garden City factory",
-    "category": "culture",
-    "country": null,
-    "source": "Smithsonian",
-    "url": "https://www.smithsonianmag.com/smart-news/these-early-biplanes-documented-the-arctic-captured-newsreel-footage-and-witnessed-lindberghs-historic-flight-now-a-rare-example-will-hang-in-a-museum-180989253/",
-    "published_at": "2026-08-04T15:17:49.000Z",
     "read_minutes": 2,
     "score": 3
   }
